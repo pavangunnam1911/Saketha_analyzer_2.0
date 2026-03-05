@@ -370,5 +370,14 @@
   },
   "ZString": {
     "latest_version": "2.6.0"
+  },
+  "EntityFramework.MappingAPI": {
+    "latest_version": "6.2.1"
+  },
+  "Microsoft.EntityFramework.MappingAPI": {
+    "latest_version": null,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": []
   }
 }

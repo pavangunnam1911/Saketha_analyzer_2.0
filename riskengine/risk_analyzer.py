@@ -1,231 +1,188 @@
 import json
+import requests
+import re
 from pathlib import Path
+from packaging.version import Version, InvalidVersion
+from time import sleep
+from tqdm import tqdm
 
-
-# -------- PATHS --------
-
+# Paths
 BASE_DIR = Path(__file__).resolve().parent.parent
+AGGREGATED_FILE = BASE_DIR / "aggregated" / "packages_aggregated.json"
+METADATA_FOLDER = BASE_DIR / "metadata"
+OUTPUT_FILE = METADATA_FOLDER / "packages_metadata.json"
 
-METADATA_FILE = BASE_DIR / "metadata" / "packages_metadata.json"
+# Risk Engine Paths
+RISK_FOLDER = BASE_DIR / "risk"
+DEPRECATED_FILE = RISK_FOLDER / "deprecated.json"
+RISK_REPORT = RISK_FOLDER / "packages_risk_report.json"
 
-OUTPUT_FOLDER = BASE_DIR / "risk"
+FLAT_API = "https://api.nuget.org/v3-flatcontainer/{package}/index.json"
 
-FULL_REPORT = OUTPUT_FOLDER / "packages_risk_report.json"
+def load_json(file_path):
+    if file_path.exists():
+        with open(file_path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {}
 
-SPLIT_FILES = {
-    "CRITICAL": OUTPUT_FOLDER / "critical.json",
-    "HIGH": OUTPUT_FOLDER / "high.json",
-    "MEDIUM": OUTPUT_FOLDER / "medium.json",
-    "LOW": OUTPUT_FOLDER / "low.json",
-    "SAFE": OUTPUT_FOLDER / "safe.json",
-    "UNKNOWN": OUTPUT_FOLDER / "unknown.json",
-}
+def save_json(file_path, data):
+    file_path.parent.mkdir(exist_ok=True, parents=True)
+    with open(file_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
 
-TXT_REPORT = OUTPUT_FOLDER / "risk_report.txt"
+def fetch_versions(package_name):
+    url = FLAT_API.format(package=package_name.lower())
+    try:
+        r = requests.get(url, timeout=10)
+        return r.json().get("versions", []) if r.status_code == 200 else []
+    except: return []
 
+def get_latest_version(versions):
+    if not versions: return None
+    try:
+        return sorted(versions, key=lambda v: Version(v))[-1]
+    except: return versions[-1]
 
-# -------- DEPRECATED PACKAGE LIST --------
+# ---------------------------------------------------------
+# INFINITE JINA AI CHECKER (NEVER SKIPS)
+# ---------------------------------------------------------
+def deep_check_deprecation_via_jina(package_name):
+    """
+    Infinite retry loop. Will not exit until a valid 200 OK 
+    response with actual content is received.
+    """
+    jina_url = f"https://r.jina.ai/https://www.nuget.org/packages/{package_name}"
+    ui_indicators = [
+        "this package has been deprecated",
+        "author has deprecated this package",
+        "is no longer maintained",
+    ]
 
-DEPRECATED_PACKAGES = {
-    "System.Web",
-    "Microsoft.AspNet.WebApi",
-    "Microsoft.Owin",
-    "BinaryFormatter"
-}
+    attempt = 1
+    while True:  # 🚨 INFINITE RETRY LOOP
+        try:
+            print(f"🔍 [JINA SCAN] Attempt {attempt} for: {package_name}")
+            headers = {"X-Return-Format": "markdown"}
+            
+            # 30-second blocking request
+            response = requests.get(jina_url, headers=headers, timeout=30)
 
+            if response.status_code == 200:
+                content = response.text.lower()
+                
+                # Check if Jina returned a "Still Processing" stub
+                if len(content) < 300 and ("processing" in content or "wait" in content):
+                    print(f"⏳ Jina hasn't rendered yet. Waiting 10s...")
+                    sleep(10)
+                    attempt += 1
+                    continue
 
-# -------- CLEAN OLD FILES --------
+                # SUCCESS: Parse the actual content
+                found_keywords = [k for k in ui_indicators if k in content]
+                if found_keywords:
+                    print(f"🚩 [MATCH FOUND] '{package_name}' matches: {found_keywords}")
+                    match = re.search(r"recommended to use \[(.*?)\]", content)
+                    alt = match.group(1) if match else "Check NuGet UI"
+                    return True, alt, [f"UI Match: {k}" for k in found_keywords]
+                
+                print(f"🟢 [CLEAN] No deprecation banners found for {package_name}")
+                return False, None, []
 
-def clean_previous_outputs():
+            elif response.status_code == 429:
+                print(f"⚠️ [RATE LIMIT] Jina is throttling. Waiting 20s...")
+                sleep(20)
+            elif response.status_code == 500:
+                print(f"❌ [SERVER ERROR] Jina/NuGet internal error. Retrying in 10s...")
+                sleep(10)
+            else:
+                print(f"❌ [STATUS {response.status_code}] Retrying in 5s...")
+                sleep(5)
 
-    if OUTPUT_FOLDER.exists():
+        except Exception as e:
+            print(f"⚠️ [CONNECTION ERROR] {e}. Retrying in 10s...")
+            sleep(10)
+        
+        attempt += 1
 
-        for file in OUTPUT_FOLDER.glob("*"):
-            file.unlink()
+def calculate_version_gap(installed, latest):
+    try:
+        v1, v2 = Version(installed), Version(latest)
+        return v2.major - v1.major
+    except: return 0
 
-        print("Previous risk reports deleted.")
-
-    OUTPUT_FOLDER.mkdir(exist_ok=True)
-
-
-# -------- RISK CALCULATION --------
-
-def calculate_risk(package):
-
-    name = package.get("name")
-    gap = package.get("version_gap")
-    latest = package.get("latest_version")
-
-    if latest is None:
-        return "UNKNOWN", "Latest version could not be determined"
-
-    if name in DEPRECATED_PACKAGES:
-        return "CRITICAL", "Package is deprecated for modern .NET versions"
-
-    if gap >= 5:
-        return "CRITICAL", "Installed version is far behind latest release"
-
-    if gap >= 3:
-        return "HIGH", "Multiple major versions behind"
-
-    if gap == 2:
-        return "MEDIUM", "Two versions behind latest"
-
-    if gap == 1:
-        return "LOW", "Slightly outdated"
-
-    return "SAFE", "Package is up to date"
-
-
-# -------- LOAD METADATA --------
-
-def load_metadata():
-
-    if not METADATA_FILE.exists():
-        raise FileNotFoundError(f"Metadata file not found: {METADATA_FILE}")
-
-    with open(METADATA_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
-
-
-# -------- ANALYZE PACKAGES --------
-
-def analyze_packages():
-
-    packages = load_metadata()
+# ---------------------------------------------------------
+# MAIN EXECUTION
+# ---------------------------------------------------------
+def run():
+    print("\n" + "="*50)
+    print("🚀 SAKETHA FORENSIC SCANNER: INFINITE RETRY MODE")
+    print("="*50)
+    
+    packages = load_json(AGGREGATED_FILE)
+    if not packages:
+        print("❌ Error: packages_aggregated.json is empty!")
+        return
 
     results = []
+    deprecated_results = []
 
     for pkg in packages:
+        name = pkg["name"]
+        installed_version = pkg["highest_version_found"]
 
-        risk_level, reason = calculate_risk(pkg)
+        print(f"\n--- Current Target: {name} ---")
+        
+        # 1. API Fetch (NuGet API)
+        versions = fetch_versions(name)
+        latest_version = get_latest_version(versions)
+        
+        # 2. Jina Deep Scan (Will block here until it succeeds)
+        deprecated, alternate, reasons = deep_check_deprecation_via_jina(name)
+        
+        # 3. Risk Engine Calculations
+        gap = calculate_version_gap(installed_version, latest_version) if latest_version else 0
 
-        result = {
-            "id": pkg["id"],
-            "name": pkg["name"],
-            "installed_version": pkg["installed_version"],
-            "latest_version": pkg["latest_version"],
-            "version_gap": pkg["version_gap"],
+        if deprecated:
+            risk_level = "DEPRECATED"
+            reason_str = f"LEGACY/DEPRECATED: {', '.join(reasons)}"
+        elif gap >= 3:
+            risk_level = "CRITICAL"
+            reason_str = f"Severe version gap: {gap} majors behind."
+        elif gap >= 1:
+            risk_level = "HIGH"
+            reason_str = f"Outdated: {gap} majors behind."
+        else:
+            risk_level = "SAFE"
+            reason_str = "Up to date."
+
+        entry = {
+            "name": name,
+            "installed_version": installed_version,
+            "latest_version": latest_version,
+            "version_gap": gap,
+            "deprecated": deprecated,
+            "alternate_package": alternate,
+            "deprecation_reasons": reasons,
             "risk_level": risk_level,
-            "reason": reason
+            "forensic_reason": reason_str
         }
 
-        results.append(result)
+        results.append(entry)
+        if deprecated:
+            deprecated_results.append(entry)
+        
+        # Small delay between packages to prevent IP bans
+        sleep(2.0)
 
-    return results
+    # 4. Save Final Forensic Reports
+    save_json(OUTPUT_FILE, results)        
+    save_json(RISK_REPORT, results)       
+    save_json(DEPRECATED_FILE, deprecated_results) 
 
-
-# -------- SAVE FULL JSON REPORT --------
-
-def save_full_report(report):
-
-    with open(FULL_REPORT, "w", encoding="utf-8") as f:
-        json.dump(report, f, indent=2)
-
-    print(f"Created: {FULL_REPORT}")
-
-
-# -------- SPLIT RISK FILES --------
-
-def split_risk_levels(report):
-
-    categorized = {key: [] for key in SPLIT_FILES.keys()}
-
-    for pkg in report:
-        categorized[pkg["risk_level"]].append(pkg)
-
-    for level, file_path in SPLIT_FILES.items():
-
-        with open(file_path, "w", encoding="utf-8") as f:
-            json.dump(categorized[level], f, indent=2)
-
-        print(f"Created: {file_path}")
-
-
-# -------- CREATE TEXT REPORT --------
-
-def create_txt_report(report):
-
-    counts = {
-        "SAFE": 0,
-        "LOW": 0,
-        "MEDIUM": 0,
-        "HIGH": 0,
-        "CRITICAL": 0,
-        "UNKNOWN": 0
-    }
-
-    for pkg in report:
-        counts[pkg["risk_level"]] += 1
-
-    with open(TXT_REPORT, "w", encoding="utf-8") as f:
-
-        f.write("DLL Dependency Risk Report\n")
-        f.write("================================\n\n")
-
-        f.write("Risk Summary\n")
-        f.write("----------------------\n")
-
-        for k, v in counts.items():
-            f.write(f"{k}: {v}\n")
-
-        f.write("\n\nCritical & High Risk Packages\n")
-        f.write("--------------------------------\n")
-
-        for pkg in report:
-
-            if pkg["risk_level"] in ["CRITICAL", "HIGH"]:
-
-                f.write(
-                    f"{pkg['name']} | "
-                    f"Installed: {pkg['installed_version']} | "
-                    f"Latest: {pkg['latest_version']} | "
-                    f"Risk: {pkg['risk_level']} | "
-                    f"{pkg['reason']}\n"
-                )
-
-    print(f"Created: {TXT_REPORT}")
-
-
-# -------- SUMMARY --------
-
-def print_summary(report):
-
-    counts = {
-        "SAFE": 0,
-        "LOW": 0,
-        "MEDIUM": 0,
-        "HIGH": 0,
-        "CRITICAL": 0,
-        "UNKNOWN": 0
-    }
-
-    for pkg in report:
-        counts[pkg["risk_level"]] += 1
-
-    print("\nRisk Summary")
-    print("----------------------")
-
-    for k, v in counts.items():
-        print(f"{k}: {v}")
-
-
-# -------- RUNNER --------
-
-def run():
-
-    clean_previous_outputs()
-
-    report = analyze_packages()
-
-    save_full_report(report)
-
-    split_risk_levels(report)
-
-    create_txt_report(report)
-
-    print_summary(report)
-
+    print("\n" + "="*50)
+    print(f"✅ FORENSIC SCAN FINISHED.")
+    print(f"Generated: {DEPRECATED_FILE} ({len(deprecated_results)} items)")
+    print("="*50 + "\n")
 
 if __name__ == "__main__":
     run()

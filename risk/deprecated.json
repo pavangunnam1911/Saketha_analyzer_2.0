@@ -1,0 +1,68 @@
+[
+  {
+    "name": "EntityFramework.MappingAPI",
+    "installed_version": "6.2.1",
+    "latest_version": "6.2.1",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Check NuGet UI",
+    "deprecation_reasons": [
+      "UI Match: this package has been deprecated",
+      "UI Match: is no longer maintained"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY/DEPRECATED: UI Match: this package has been deprecated, UI Match: is no longer maintained"
+  },
+  {
+    "name": "Microsoft.Data.OData",
+    "installed_version": "5.8.4",
+    "latest_version": "5.8.5",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Check NuGet UI",
+    "deprecation_reasons": [
+      "UI Match: this package has been deprecated"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY/DEPRECATED: UI Match: this package has been deprecated"
+  },
+  {
+    "name": "NPOI",
+    "installed_version": "2.6.2",
+    "latest_version": "2.7.6",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Check NuGet UI",
+    "deprecation_reasons": [
+      "UI Match: is no longer maintained"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY/DEPRECATED: UI Match: is no longer maintained"
+  },
+  {
+    "name": "System.Runtime.CompilerServices.Unsafe",
+    "installed_version": "6.1.2",
+    "latest_version": "7.0.0-preview.2.22152.2",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Check NuGet UI",
+    "deprecation_reasons": [
+      "UI Match: is no longer maintained"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY/DEPRECATED: UI Match: is no longer maintained"
+  },
+  {
+    "name": "System.Security.AccessControl",
+    "installed_version": "6.0.0",
+    "latest_version": "6.0.2-mauipre.1.22102.15",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Check NuGet UI",
+    "deprecation_reasons": [
+      "UI Match: is no longer maintained"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY/DEPRECATED: UI Match: is no longer maintained"
+  }
+]

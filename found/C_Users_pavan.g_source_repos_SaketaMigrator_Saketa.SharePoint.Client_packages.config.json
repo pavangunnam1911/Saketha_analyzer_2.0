@@ -1,0 +1,93 @@
+{
+  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
+  "dependencies": [
+    {
+      "name": "Autofac",
+      "version": "4.6.2"
+    },
+    {
+      "name": "HtmlAgilityPack",
+      "version": "1.11.23"
+    },
+    {
+      "name": "Microsoft.Bcl.AsyncInterfaces",
+      "version": "9.0.9"
+    },
+    {
+      "name": "Microsoft.Bcl.TimeProvider",
+      "version": "8.0.1"
+    },
+    {
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "2.1.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Abstractions",
+      "version": "8.14.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.JsonWebTokens",
+      "version": "8.14.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Logging",
+      "version": "8.14.0"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Tokens",
+      "version": "8.14.0"
+    },
+    {
+      "name": "Microsoft.SharePointOnline.CSOM",
+      "version": "16.1.25814.12000"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4"
+    },
+    {
+      "name": "System.Buffers",
+      "version": "4.6.1"
+    },
+    {
+      "name": "System.Diagnostics.DiagnosticSource",
+      "version": "6.0.2"
+    },
+    {
+      "name": "System.IdentityModel.Tokens.Jwt",
+      "version": "8.2.0"
+    },
+    {
+      "name": "System.IO.Pipelines",
+      "version": "9.0.9"
+    },
+    {
+      "name": "System.Memory",
+      "version": "4.5.5"
+    },
+    {
+      "name": "System.Numerics.Vectors",
+      "version": "4.6.1"
+    },
+    {
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.2"
+    },
+    {
+      "name": "System.Text.Encodings.Web",
+      "version": "9.0.9"
+    },
+    {
+      "name": "System.Text.Json",
+      "version": "9.0.9"
+    },
+    {
+      "name": "System.Threading.Tasks.Extensions",
+      "version": "4.5.4"
+    },
+    {
+      "name": "System.ValueTuple",
+      "version": "4.5.0"
+    }
+  ]
+}

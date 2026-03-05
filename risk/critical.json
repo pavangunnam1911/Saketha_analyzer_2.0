@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Autofac",
+    "installed_version": "4.6.2",
+    "latest_version": "9.0.0",
+    "version_gap": 5,
+    "risk_level": "CRITICAL",
+    "reason": "Installed version is far behind latest release"
+  },
+  {
+    "id": 2,
+    "name": "AutoMapper",
+    "installed_version": "6.0.2",
+    "latest_version": "16.1.0",
+    "version_gap": 10,
+    "risk_level": "CRITICAL",
+    "reason": "Installed version is far behind latest release"
+  },
+  {
+    "id": 24,
+    "name": "ExtendedNumerics.BigDecimal",
+    "installed_version": "2025.1001.2.129",
+    "latest_version": "3003.0.0.346",
+    "version_gap": 978,
+    "risk_level": "CRITICAL",
+    "reason": "Installed version is far behind latest release"
+  },
+  {
+    "id": 25,
+    "name": "FluentValidation",
+    "installed_version": "7.1.1",
+    "latest_version": "12.1.1",
+    "version_gap": 5,
+    "risk_level": "CRITICAL",
+    "reason": "Installed version is far behind latest release"
+  },
+  {
+    "id": 65,
+    "name": "Microsoft.SqlServer.SqlManagementObjects",
+    "installed_version": "150.18131.0",
+    "latest_version": "181.15.0",
+    "version_gap": 31,
+    "risk_level": "CRITICAL",
+    "reason": "Installed version is far behind latest release"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/packages.config",
+  "dependencies": [
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4"
+    }
+  ]
+}

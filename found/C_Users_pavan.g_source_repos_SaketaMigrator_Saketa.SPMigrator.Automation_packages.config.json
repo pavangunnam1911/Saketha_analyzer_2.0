@@ -1,0 +1,37 @@
+{
+  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+  "dependencies": [
+    {
+      "name": "Autofac",
+      "version": "4.6.2"
+    },
+    {
+      "name": "AutoMapper",
+      "version": "6.0.2"
+    },
+    {
+      "name": "Biggy.Core",
+      "version": "0.1.0.1"
+    },
+    {
+      "name": "Biggy.Data.Json",
+      "version": "0.1.0.1"
+    },
+    {
+      "name": "Inflector",
+      "version": "1.0.0.0"
+    },
+    {
+      "name": "Microsoft.PowerShell.5.ReferenceAssemblies",
+      "version": "1.1.0"
+    },
+    {
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.1245.22"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4"
+    }
+  ]
+}

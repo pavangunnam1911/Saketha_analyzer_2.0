@@ -1,0 +1,74 @@
+[
+  {
+    "id": 19,
+    "name": "DocumentFormat.OpenXml",
+    "installed_version": "2.10.1",
+    "latest_version": "3.4.1",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 22,
+    "name": "Enums.NET",
+    "installed_version": "4.0.1",
+    "latest_version": "5.0.0",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 32,
+    "name": "MathNet.Numerics.Signed",
+    "installed_version": "4.15.0",
+    "latest_version": "5.0.0",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 54,
+    "name": "Microsoft.IO.RecyclableMemoryStream",
+    "installed_version": "2.3.2",
+    "latest_version": "3.0.1",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 73,
+    "name": "SixLabors.Fonts",
+    "installed_version": "1.0.0",
+    "latest_version": "2.1.3",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 74,
+    "name": "SixLabors.ImageSharp",
+    "installed_version": "2.1.4",
+    "latest_version": "3.1.12",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 121,
+    "name": "Xceed.Wpf.Controls",
+    "installed_version": "6.0.16356.15490",
+    "latest_version": "7.3.25458.6675",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  },
+  {
+    "id": 122,
+    "name": "Xceed.Wpf.DataGrid",
+    "installed_version": "6.0.16356.15490",
+    "latest_version": "7.3.25458.6675",
+    "version_gap": 1,
+    "risk_level": "LOW",
+    "reason": "Slightly outdated"
+  }
+]

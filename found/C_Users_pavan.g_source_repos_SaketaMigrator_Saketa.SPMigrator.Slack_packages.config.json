@@ -1,0 +1,13 @@
+{
+  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/packages.config",
+  "dependencies": [
+    {
+      "name": "HtmlAgilityPack",
+      "version": "1.11.23"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4"
+    }
+  ]
+}

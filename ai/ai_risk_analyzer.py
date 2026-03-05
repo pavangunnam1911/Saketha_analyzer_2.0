@@ -80,6 +80,9 @@ Tasks:
 
 Sort the analysis from CRITICAL risk to LOW risk.
 
+if required use the following link placing the package name in the link:
+https://www.nuget.org/packages/name_of_the_package,eg:(Microsoft.SqlServer.SqlManagementObjects)/
+
 Packages:
 
 {json.dumps(packages, indent=2)}

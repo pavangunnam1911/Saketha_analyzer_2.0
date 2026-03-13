@@ -1,0 +1,77 @@
+{
+  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+  "dependencies": [
+    {
+      "name": "AutoMapper",
+      "version": "6.0.2"
+    },
+    {
+      "name": "Caliburn.Micro",
+      "version": "3.1.0"
+    },
+    {
+      "name": "Caliburn.Micro.Core",
+      "version": "3.1.0"
+    },
+    {
+      "name": "ControlzEx",
+      "version": "3.0.2.4"
+    },
+    {
+      "name": "DocumentFormat.OpenXml",
+      "version": "2.10.1"
+    },
+    {
+      "name": "FluentValidation",
+      "version": "7.1.1"
+    },
+    {
+      "name": "gong-wpf-dragdrop",
+      "version": "2.3.2"
+    },
+    {
+      "name": "log4net",
+      "version": "3.2.0"
+    },
+    {
+      "name": "MahApps.Metro",
+      "version": "1.6.5"
+    },
+    {
+      "name": "Microsoft.SqlServer.SqlManagementObjects",
+      "version": "150.18131.0"
+    },
+    {
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.1245.22"
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.4"
+    },
+    {
+      "name": "System.IO.FileSystem.Primitives",
+      "version": "4.3.0"
+    },
+    {
+      "name": "System.IO.Packaging",
+      "version": "4.7.0"
+    },
+    {
+      "name": "ToastNotifications",
+      "version": "2.3.4"
+    },
+    {
+      "name": "ToastNotifications.Messages",
+      "version": "2.3.4"
+    },
+    {
+      "name": "Xceed.Wpf.Controls",
+      "version": "6.0.16356.15490"
+    },
+    {
+      "name": "Zlib.Portable.Signed",
+      "version": "1.11.0"
+    }
+  ]
+}

@@ -4,10 +4,6 @@
     {
       "name": "MediaTypeMap",
       "version": "2.1.0.0"
-    },
-    {
-      "name": "EntityFramework.MappingAPI",
-      "version": "6.2.1"
     }
   ]
 }

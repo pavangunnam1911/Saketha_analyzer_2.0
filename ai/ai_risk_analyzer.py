@@ -1,94 +1,104 @@
 import json
 import os
+import datetime
 from pathlib import Path
 import google.generativeai as genai
 from dotenv import load_dotenv
 
+# ------------------------------------------------------------------
+# CONFIGURATION & ENVIRONMENT SETUP
+# ------------------------------------------------------------------
 load_dotenv()
-API_KEY = os.getenv("GEMINI_API_KEY")
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
-if not API_KEY:
-    raise ValueError("GEMINI_API_KEY not found in .env file")
-
-genai.configure(api_key=API_KEY)
-# Using the efficient flash model for quick forensic analysis
-MODEL = "gemini-2.5-flash-lite" 
+MODEL_NAME = "gemini-3.1-flash-lite-preview" 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 RISK_REPORT = BASE_DIR / "risk" / "packages_risk_report.json"
+ROADMAP_FILE = BASE_DIR / "risk" / "tech_roadmap.json"
 OUTPUT_FOLDER = BASE_DIR / "ai_reports"
-OUTPUT_JSON = OUTPUT_FOLDER / "ai_dependency_report.json"
-OUTPUT_TXT = OUTPUT_FOLDER / "ai_dependency_report.txt"
+# Changed to .md for better readability
+OUTPUT_MD = OUTPUT_FOLDER / "Saketha_Forensic_Report.md"
 
-def load_all_risky_packages():
-    """Loads packages, specifically flagging those marked as DEPRECATED."""
-    if not RISK_REPORT.exists():
-        return []
+def load_data():
+    packages = []
+    if RISK_REPORT.exists():
+        with open(RISK_REPORT, "r", encoding="utf-8") as f:
+            packages = json.load(f) 
     
-    with open(RISK_REPORT, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    
-    # We send everything except 'SAFE' to the AI for a full architectural review
-    return [pkg for pkg in data if pkg["risk_level"] != "SAFE"]
-
-def build_forensic_prompt(packages):
-    return f"""
-You are a Senior .NET Architectural Consultant and Security Auditor.
-Analyze these dependencies for the 'Saketha' enterprise system.
-
-### CRITICAL INSTRUCTION:
-Focus heavily on packages with risk_level: 'DEPRECATED'. 
-For these, you MUST:
-1. Verify the deprecation check for the source "https://www.nuget.org/packages/package-name" and identify why it was deprecated and if it is not deprecated provide a reason for that .
-2. Validate the 'alternate_package' provided or suggest a better modern equivalent (e.g., .NET 8/9 standard).
-3. Explain the "Breaking Change" impact of moving to the alternative.
-
-### FOR OUTDATED PACKAGES (CRITICAL/HIGH):
-1. Provide a risk assessment of the version gap.
-2. Mention if there are known security vulnerabilities (CVEs) in the installed version.
-
-### DATA FOR ANALYSIS:
-{json.dumps(packages, indent=2)}
-
-### OUTPUT FORMAT:
-Return a professional forensic report. 
-Structure: 
-- Executive Summary
-- Section 1: Deprecated Packages & Migration Roadmaps
-- Section 2: High/Critical Risk Updates
-- Section 3: Recommended Next Steps
-"""
+    threats = []
+    if ROADMAP_FILE.exists():
+        with open(ROADMAP_FILE, "r", encoding="utf-8") as f:
+            # Loading full data from policy watcher
+            threats = json.load(f)
+            
+    return packages, threats
 
 def run():
-    print("\n🤖 Initiating AI Forensic Analysis...")
-    packages = load_all_risky_packages()
-    
-    if not packages:
-        print("No risky packages found to analyze.")
-        return
+    print("\n" + "🚀" * 20)
+    print(" SAKETHA MIGRATION ANALYZER: AGENTIC LOOP")
+    print("🚀" * 20)
 
-    print(f"Analyzing {len(packages)} packages (including Deprecated items)...")
+    all_packages, policy_intel = load_data()
     
-    model = genai.GenerativeModel(MODEL)
-    prompt = build_forensic_prompt(packages)
+    model = genai.GenerativeModel(MODEL_NAME)
+    chat = model.start_chat(history=[])
+
+    # --- STAGE 1: THE FORENSIC JUDGE ---
+    print("\n🕵️ [STAGE 1: AUDIT] Identifying Deprecated Packages...")
+    prompt_1 = f"""
+    ROLE: Enterprise Dependency Auditor.
+    TASK: Identify ONLY deprecated/EOL packages from this list: {json.dumps(all_packages)}.
+    Cross-reference with known NuGet deprecation patterns.
+    """
+    response_1 = chat.send_message(prompt_1)
+
+    # --- STAGE 2: THE SECURITY ARCHITECT ---
+    print("\n🏗️ [STAGE 2: ANALYSIS] Mapping Platform Policy Risks...")
+    prompt_2 = f"""
+    ROLE: Cloud Platform Risk Architect.
+    TASK: Analyze these live policy updates found by the Watchtower: {json.dumps(policy_intel)}.
+    Determine specific breaking changes for SharePoint, OneDrive, and Teams.
+    """
+    response_2 = chat.send_message(prompt_2)
+
+    # --- STAGE 3: THE REPORTER (REWRITTEN FOR DETAILED MARKDOWN) ---
+    print("\n📊 [STAGE 3: REPORTING] Synthesizing Final Markdown Report...")
     
-    try:
-        response = model.generate_content(prompt)
-        ai_text = response.text
-        
-        OUTPUT_FOLDER.mkdir(exist_ok=True)
-        
-        # Save as Text for human reading
-        with open(OUTPUT_TXT, "w", encoding="utf-8") as f:
-            f.write(ai_text)
-            
-        # Save as JSON for system ingestion
-        with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
-            json.dump({"report": ai_text, "analyzed_count": len(packages)}, f, indent=2)
-            
-        print(f"✅ AI Forensic Report generated at: {OUTPUT_FOLDER}")
-    except Exception as e:
-        print(f"❌ AI Analysis failed: {e}")
+    prompt_3 = """
+    ROLE: Chief Technology Risk Officer.
+    
+    TASK:
+    Generate a professional, high-fidelity Markdown Risk Report for the Saketa Migration Tool.
+    
+    COMPONENTS TO INCLUDE:
+    1. **Executive Summary**: Overall risk score (CRITICAL/HIGH/MEDIUM) based on both dependencies and live policy changes.
+    2. **Verified Deprecated Dependencies**: 
+       - List packages found in Stage 1.
+       - Add a 'Verification Status' (e.g., '✅ Confirmed via NuGet API' or '⚠️ Unmaintained - Community Flagged').
+       - Include the specific source file and version.
+    3. **Watchtower Policy Sync**:
+       - Map the live announcements found in the 'ROADMAP_FILE' to the migration tool's features.
+       - Highlight any 'March 2026' specific deadlines found by the policy watcher.
+    4. **Engineering Roadmap**: Specific code changes and architectural migrations required.
+
+    FORMATTING REQUIREMENTS:
+    - Use clear headers, bold text for severity, and tables for package lists.
+    - If a package is affected by a live policy change (e.g., a Microsoft API retirement), highlight the connection.
+    - Ensure the tone is forensic and professional.
+    """
+    
+    response_3 = chat.send_message(prompt_3)
+    final_report = response_3.text
+
+    # --- FINALIZATION & STORAGE ---
+    OUTPUT_FOLDER.mkdir(exist_ok=True)
+    with open(OUTPUT_MD, "w", encoding="utf-8") as f:
+        f.write(final_report)
+
+    print(f"\n" + "✅" * 20)
+    print(f"PIPELINE COMPLETE: {OUTPUT_MD.name}")
+    print("✅" * 20 + "\n")
 
 if __name__ == "__main__":
     run()

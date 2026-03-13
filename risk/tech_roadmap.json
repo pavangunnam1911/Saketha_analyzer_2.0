@@ -1,0 +1,53 @@
+{
+  "threats": [
+    {
+      "platform": "Microsoft Partner Center",
+      "feature_or_api": "App+User API access (MFA enforcement)",
+      "deadline": "2026-04",
+      "impact_summary": "All API calls made without multifactor authentication (MFA) will be blocked, resulting in 401 response codes and 900421 errors.",
+      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
+    },
+    {
+      "platform": "Microsoft Partner Center",
+      "feature_or_api": "Reconciliation files (ReferenceId attribute)",
+      "deadline": "2026-04",
+      "impact_summary": "The ReferenceId attribute in Billed/Unbilled Reconciliation files changes to a structured JSON format. Existing string-based parsing logic will fail.",
+      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
+    },
+    {
+      "platform": "Microsoft Azure",
+      "feature_or_api": "Azure Application Gateway v1",
+      "deadline": "2026-04",
+      "impact_summary": "Azure Application Gateway v1 will be retired. Transition to v2 is required.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": ".NET",
+      "feature_or_api": ".NET 9",
+      "deadline": "2026-05",
+      "impact_summary": "End of servicing for .NET 9. Systems must migrate to a supported version to receive security updates.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": "Microsoft SharePoint",
+      "feature_or_api": "SharePoint Server 2016 / 2019 / SharePoint Designer 2013",
+      "deadline": "2026-07",
+      "impact_summary": "These products reach end of support. No new security or non-security updates will be available.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": "Microsoft Office",
+      "feature_or_api": "Office 2021 (All versions/LTSC)",
+      "deadline": "2026-10",
+      "impact_summary": "Office 2021 suite products (Word, Excel, Outlook, etc.) reach end of support/retirement.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": ".NET",
+      "feature_or_api": ".NET 8 (LTS)",
+      "deadline": "2026-11",
+      "impact_summary": "End of servicing for .NET 8 (LTS). Transition to a later version is required.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    }
+  ]
+}

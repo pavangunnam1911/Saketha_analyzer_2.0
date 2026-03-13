@@ -2,7 +2,7 @@
   {
     "name": "Autofac",
     "installed_version": "4.6.2",
-    "latest_version": "9.0.0",
+    "latest_version": "9.1.0",
     "version_gap": 5,
     "deprecated": false,
     "alternate_package": null,
@@ -23,7 +23,7 @@
   },
   {
     "name": "Azure.Core",
-    "installed_version": "1.44.1",
+    "installed_version": "1.44.1.0",
     "latest_version": "1.51.1",
     "version_gap": 0,
     "deprecated": false,
@@ -44,6 +44,17 @@
     "forensic_reason": "Up to date."
   },
   {
+    "name": "Azure.Storage.Blobs",
+    "installed_version": "12.25.0",
+    "latest_version": "12.28.0-beta.1",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "Azure.Storage.Common",
     "installed_version": "12.24.0",
     "latest_version": "12.27.0-beta.1",
@@ -56,6 +67,17 @@
   },
   {
     "name": "Azure.Storage.Files.Shares",
+    "installed_version": "12.23.0",
+    "latest_version": "12.26.0-beta.1",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "Azure.Storage.Queues",
     "installed_version": "12.23.0",
     "latest_version": "12.26.0-beta.1",
     "version_gap": 0,
@@ -110,18 +132,103 @@
     "forensic_reason": "Up to date."
   },
   {
-    "name": "EntityFramework.MappingAPI",
-    "installed_version": "6.2.1",
-    "latest_version": "6.2.1",
+    "name": "Caliburn.Micro",
+    "installed_version": "3.1.0",
+    "latest_version": "5.0.258",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
+  },
+  {
+    "name": "Caliburn.Micro.Core",
+    "installed_version": "3.1.0",
+    "latest_version": "5.0.258",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
+  },
+  {
+    "name": "Caliburn.Micro.Logging",
+    "installed_version": "2.0.3.0",
+    "latest_version": "2.0.3",
     "version_gap": 0,
-    "deprecated": true,
-    "alternate_package": "Check NuGet UI",
-    "deprecation_reasons": [
-      "UI Match: this package has been deprecated",
-      "UI Match: is no longer maintained"
-    ],
-    "risk_level": "DEPRECATED",
-    "forensic_reason": "LEGACY/DEPRECATED: UI Match: this package has been deprecated, UI Match: is no longer maintained"
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "Caliburn.Micro.Logging.NLog",
+    "installed_version": "2.0.3.0",
+    "latest_version": "2.0.3",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "Caliburn.Micro.Start",
+    "installed_version": "3.1.0",
+    "latest_version": "3.2.0",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "ControlzEx",
+    "installed_version": "3.0.2.4",
+    "latest_version": "7.0.3",
+    "version_gap": 4,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "CRITICAL",
+    "forensic_reason": "Severe version gap: 4 majors behind."
+  },
+  {
+    "name": "DocumentFormat.OpenXml",
+    "installed_version": "2.10.1",
+    "latest_version": "3.4.1",
+    "version_gap": 1,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 1 majors behind."
+  },
+  {
+    "name": "Dropbox.Api",
+    "installed_version": "4.9.0",
+    "latest_version": "7.0.0",
+    "version_gap": 3,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "CRITICAL",
+    "forensic_reason": "Severe version gap: 3 majors behind."
+  },
+  {
+    "name": "Easy.Logger",
+    "installed_version": "2.0.0",
+    "latest_version": "4.1.0",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
   },
   {
     "name": "Enums.NET",
@@ -135,6 +242,17 @@
     "forensic_reason": "Outdated: 1 majors behind."
   },
   {
+    "name": "ExcelLibrary",
+    "installed_version": "1.2011.7.31",
+    "latest_version": "1.2011.7.31",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "ExtendedNumerics.BigDecimal",
     "installed_version": "2025.1001.2.129",
     "latest_version": "3003.0.0.346",
@@ -144,6 +262,28 @@
     "deprecation_reasons": [],
     "risk_level": "CRITICAL",
     "forensic_reason": "Severe version gap: 978 majors behind."
+  },
+  {
+    "name": "FluentValidation",
+    "installed_version": "7.1.1",
+    "latest_version": "12.1.1",
+    "version_gap": 5,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "CRITICAL",
+    "forensic_reason": "Severe version gap: 5 majors behind."
+  },
+  {
+    "name": "gong-wpf-dragdrop",
+    "installed_version": "2.3.2",
+    "latest_version": "4.0.0",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
   },
   {
     "name": "HtmlAgilityPack",
@@ -168,6 +308,17 @@
     "forensic_reason": "Up to date."
   },
   {
+    "name": "LinqToExcel",
+    "installed_version": "1.11.0",
+    "latest_version": "2.0.0-prerelease-2",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "log4net",
     "installed_version": "3.2.0",
     "latest_version": "3.3.0",
@@ -177,6 +328,17 @@
     "deprecation_reasons": [],
     "risk_level": "SAFE",
     "forensic_reason": "Up to date."
+  },
+  {
+    "name": "MahApps.Metro",
+    "installed_version": "1.6.5",
+    "latest_version": "3.0.0-rc0529",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
   },
   {
     "name": "MathNet.Numerics.Signed",
@@ -224,8 +386,8 @@
   },
   {
     "name": "Microsoft.Bcl.AsyncInterfaces",
-    "installed_version": "9.0.9",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -236,7 +398,7 @@
   {
     "name": "Microsoft.Bcl.TimeProvider",
     "installed_version": "8.0.1",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -280,9 +442,20 @@
     "forensic_reason": "Up to date."
   },
   {
+    "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "Microsoft.Extensions.Logging.Abstractions",
-    "installed_version": "2.1.0",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -314,7 +487,7 @@
   },
   {
     "name": "Microsoft.Graph.Core",
-    "installed_version": "3.2.1",
+    "installed_version": "3.2.1.0",
     "latest_version": "3.2.5",
     "version_gap": 0,
     "deprecated": false,
@@ -326,7 +499,7 @@
   {
     "name": "Microsoft.Identity.Client",
     "installed_version": "4.81.0",
-    "latest_version": "4.82.1",
+    "latest_version": "4.83.1",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -369,7 +542,7 @@
   },
   {
     "name": "Microsoft.IdentityModel.Protocols",
-    "installed_version": "8.2.0",
+    "installed_version": "8.14.0.0",
     "latest_version": "8.16.0",
     "version_gap": 0,
     "deprecated": false,
@@ -380,7 +553,7 @@
   },
   {
     "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
-    "installed_version": "8.2.0",
+    "installed_version": "8.14.0.0",
     "latest_version": "8.16.0",
     "version_gap": 0,
     "deprecated": false,
@@ -402,7 +575,7 @@
   },
   {
     "name": "Microsoft.IdentityModel.Validators",
-    "installed_version": "8.2.0",
+    "installed_version": "8.14.0.0",
     "latest_version": "8.16.0",
     "version_gap": 0,
     "deprecated": false,
@@ -533,6 +706,17 @@
     "forensic_reason": "Up to date."
   },
   {
+    "name": "Microsoft.SqlServer.SqlManagementObjects",
+    "installed_version": "150.18131.0",
+    "latest_version": "181.15.0",
+    "version_gap": 31,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "CRITICAL",
+    "forensic_reason": "Severe version gap: 31 majors behind."
+  },
+  {
     "name": "Microsoft.Web.WebView2",
     "installed_version": "1.0.1245.22",
     "latest_version": "1.0.3848-prerelease",
@@ -564,6 +748,17 @@
     "deprecation_reasons": [],
     "risk_level": "SAFE",
     "forensic_reason": "Up to date."
+  },
+  {
+    "name": "NLog",
+    "installed_version": "4.4.4",
+    "latest_version": "6.1.1",
+    "version_gap": 2,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 2 majors behind."
   },
   {
     "name": "NPOI",
@@ -623,6 +818,17 @@
     "forensic_reason": "Outdated: 1 majors behind."
   },
   {
+    "name": "sqlite-net",
+    "installed_version": "1.0.8",
+    "latest_version": "1.6.292",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "Std.UriTemplate",
     "installed_version": "2.0.1",
     "latest_version": "2.0.8",
@@ -646,8 +852,30 @@
   },
   {
     "name": "System.ClientModel",
-    "installed_version": "1.1.0",
+    "installed_version": "1.7.0",
     "latest_version": "1.9.0",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.Collections.Concurrent",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.ComponentModel.EventBasedAsync",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -668,8 +896,30 @@
   },
   {
     "name": "System.Diagnostics.DiagnosticSource",
-    "installed_version": "6.0.2",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.DirectoryServices.AccountManagement",
+    "installed_version": "4.7.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.Dynamic.Runtime",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -680,7 +930,7 @@
   {
     "name": "System.Formats.Asn1",
     "installed_version": "8.0.1",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -711,9 +961,31 @@
     "forensic_reason": "Up to date."
   },
   {
+    "name": "System.IO.FileSystem.Primitives",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
     "name": "System.IO.Hashing",
-    "installed_version": "8.0.0",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "8.0.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.IO.Packaging",
+    "installed_version": "4.7.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -723,8 +995,19 @@
   },
   {
     "name": "System.IO.Pipelines",
-    "installed_version": "9.0.9",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.Linq.Queryable",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -756,8 +1039,8 @@
   },
   {
     "name": "System.Memory.Data",
-    "installed_version": "6.0.0",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -778,8 +1061,19 @@
   },
   {
     "name": "System.Net.Http.WinHttpHandler",
-    "installed_version": "7.0.0",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "7.0.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "System.Net.Requests",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -904,7 +1198,7 @@
   {
     "name": "System.Security.Cryptography.Xml",
     "installed_version": "6.0.1",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -948,7 +1242,7 @@
   {
     "name": "System.Text.Encoding.CodePages",
     "installed_version": "5.0.0",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -958,8 +1252,8 @@
   },
   {
     "name": "System.Text.Encodings.Web",
-    "installed_version": "9.0.9",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -969,8 +1263,8 @@
   },
   {
     "name": "System.Text.Json",
-    "installed_version": "9.0.9",
-    "latest_version": "11.0.0-preview.1.26104.118",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,
@@ -1004,6 +1298,61 @@
     "name": "Tavis.UriTemplates",
     "installed_version": "2.0.0",
     "latest_version": "2.0.0",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "ToastNotifications",
+    "installed_version": "2.5.1.0",
+    "latest_version": "2.5.1",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "ToastNotifications.Messages",
+    "installed_version": "2.3.4",
+    "latest_version": "2.5.1",
+    "version_gap": 0,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "SAFE",
+    "forensic_reason": "Up to date."
+  },
+  {
+    "name": "Xceed.Wpf.Controls",
+    "installed_version": "6.0.16356.15490",
+    "latest_version": "7.3.25458.6675",
+    "version_gap": 1,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 1 majors behind."
+  },
+  {
+    "name": "Xceed.Wpf.DataGrid",
+    "installed_version": "6.0.16356.15490",
+    "latest_version": "7.3.25458.6675",
+    "version_gap": 1,
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "risk_level": "HIGH",
+    "forensic_reason": "Outdated: 1 majors behind."
+  },
+  {
+    "name": "Zlib.Portable.Signed",
+    "installed_version": "1.11.0",
+    "latest_version": "1.11.0",
     "version_gap": 0,
     "deprecated": false,
     "alternate_package": null,

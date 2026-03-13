@@ -1,4 +1,5 @@
 from pathlib import Path
+from watchtower.policy_monitor import analyze_announcements
 import shutil
 
 from core.extractor import extract_all
@@ -79,6 +80,9 @@ def run_pipeline():
     print("\nSTEP 4 → Running Forensic Risk Engine...")
     print("Categorizing results into: Deprecated, Critical, High, and Safe.")
     risk_engine()
+    
+    print("\nSTEP 4.5 → Watchtower: Ingesting Global Policy Changes...")
+    analyze_announcements()
 
     # STEP 5: AI REPORTING
     print("\nSTEP 5 → AI Architectural Review")

@@ -37,53 +37,35 @@ def clean_previous_outputs():
 
 
 def aggregate_dependencies():
-    packages_data = defaultdict(set)
-    app_data = defaultdict(set)
-
+    packages_data = defaultdict(lambda: {"versions": set(), "sources": set()})
+    
     files = load_all_json_files()
-
-    print(f"Total JSON files detected: {len(files)}")
-
     for file in files:
         with open(file, "r", encoding="utf-8") as f:
             data = json.load(f)
-
-        source_file = data.get("source_file", "").lower()
+        
+        source_file = data.get("source_file", "")
         dependencies = data.get("dependencies", [])
 
         for dep in dependencies:
             name = dep.get("name")
             version = dep.get("version")
+            if name and version:
+                packages_data[name]["versions"].add(version)
+                packages_data[name]["sources"].add(source_file) # Track the file!
 
-            if not name or not version:
-                continue
-
-            if "packages.config" in source_file:
-                packages_data[name].add(version)
-
-            elif "app.config" in source_file:
-                app_data[name].add(version)
-
-    return packages_data, app_data
-
+    return packages_data
 
 def build_output_structure(data_dict):
-    """
-    Build sorted output with incremental ID
-    """
     result = []
-
-    for name, versions in data_dict.items():
-        versions_list = list(versions)
-        versions_sorted = safe_version_sort(versions_list)
-
+    for name, info in data_dict.items():
+        versions_sorted = safe_version_sort(list(info["versions"]))
         result.append({
             "name": name,
-            "versions_found": versions_sorted,
             "highest_version_found": versions_sorted[-1],
+            "sources": list(info["sources"]), # Now stored in the JSON
             "unique_versions_count": len(versions_sorted)
         })
-
     # Sort alphabetically
     result = sorted(result, key=lambda x: x["name"].lower())
 
@@ -104,16 +86,21 @@ def write_output(filename, data):
 
     print(f"Created: {output_path}")
 
-
 def run():
-
     # 🔹 Remove old aggregated files
     clean_previous_outputs()
 
-    packages_data, app_data = aggregate_dependencies()
+    # Now returns ONE combined dictionary with sources included
+    combined_data = aggregate_dependencies()
 
-    packages_output = build_output_structure(packages_data)
-    app_output = build_output_structure(app_data)
+    # Filter into two lists while keeping the new structure
+    packages_output = build_output_structure({
+        k: v for k, v in combined_data.items() if any("packages.config" in s for s in v["sources"])
+    })
+    
+    app_output = build_output_structure({
+        k: v for k, v in combined_data.items() if any("app.config" in s for s in v["sources"])
+    })
 
     write_output("packages_aggregated.json", packages_output)
     write_output("app_aggregated.json", app_output)
@@ -122,6 +109,25 @@ def run():
     print(f"Unique packages.config entries: {len(packages_output)}")
     print(f"Unique app.config entries: {len(app_output)}")
 
+def build_output_structure(data_dict):
+    result = []
+    for name, info in data_dict.items():
+        versions_list = list(info["versions"])
+        versions_sorted = safe_version_sort(versions_list)
 
-if __name__ == "__main__":
-    run()
+        result.append({
+            "name": name,
+            "versions_found": versions_sorted,
+            "highest_version_found": versions_sorted[-1],
+            "sources": list(info["sources"]), # <--- CRITICAL FOR AI TRACEABILITY
+            "unique_versions_count": len(versions_sorted)
+        })
+
+    # Sort alphabetically
+    result = sorted(result, key=lambda x: x["name"].lower())
+
+    # Add incremental ID
+    for idx, item in enumerate(result, start=1):
+        item["id"] = idx
+
+    return result

@@ -1,143 +1,320 @@
 import json
-import requests
+import asyncio
+import aiohttp
 import re
+import time
+import random
 from pathlib import Path
-from packaging.version import Version, InvalidVersion
-from time import sleep
+from packaging.version import Version
 from tqdm import tqdm
 
-# Paths
+# ----------------------------------------------------
+# PATH CONFIG
+# ----------------------------------------------------
+
 BASE_DIR = Path(__file__).resolve().parent.parent
-AGGREGATED_FILE = BASE_DIR / "aggregated" / "packages_aggregated.json"
+
+PACKAGES_CONFIG_JSON = BASE_DIR / "aggregated" / "packages_aggregated.json"
+APP_CONFIG_JSON = BASE_DIR / "aggregated" / "app_aggregated.json"
+
 METADATA_FOLDER = BASE_DIR / "metadata"
 OUTPUT_FILE = METADATA_FOLDER / "packages_metadata.json"
 CACHE_FILE = METADATA_FOLDER / "nuget_cache.json"
 
-# APIs
-FLAT_API = "https://api.nuget.org/v3-flatcontainer/{package}/index.json"
+# ----------------------------------------------------
+# JINA RATE LIMIT CONFIG
+# ----------------------------------------------------
 
-def load_json(file_path):
-    if file_path.exists():
-        with open(file_path, "r", encoding="utf-8") as f:
+JINA_REQUESTS_PER_MINUTE = 20
+JINA_INTERVAL = 60 / JINA_REQUESTS_PER_MINUTE
+
+last_jina_request = 0
+jina_lock = asyncio.Lock()
+
+# ----------------------------------------------------
+# FILE HELPERS
+# ----------------------------------------------------
+
+def load_json(path):
+    if path.exists():
+        with open(path, "r", encoding="utf-8") as f:
             return json.load(f)
-    return {}
+    return []
 
-def save_json(file_path, data):
-    with open(file_path, "w", encoding="utf-8") as f:
+def save_json_atomic(path, data):
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    temp = path.with_suffix(".tmp")
+
+    with open(temp, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
 
-def fetch_versions(package_name):
-    url = FLAT_API.format(package=package_name.lower())
+    temp.replace(path)
+
+# ----------------------------------------------------
+# RATE LIMITER
+# ----------------------------------------------------
+
+async def wait_for_jina_slot():
+
+    global last_jina_request
+
+    async with jina_lock:
+
+        now = time.time()
+        wait_time = JINA_INTERVAL - (now - last_jina_request)
+
+        if wait_time > 0:
+            await asyncio.sleep(wait_time)
+
+        last_jina_request = time.time()
+
+# ----------------------------------------------------
+# FETCH PACKAGE VERSIONS
+# ----------------------------------------------------
+
+async def fetch_versions(session, package):
+
+    url = f"https://api.nuget.org/v3-flatcontainer/{package.lower()}/index.json"
+
     try:
-        r = requests.get(url, timeout=10)
-        return r.json().get("versions", []) if r.status_code == 200 else []
-    except: return []
 
-def get_latest_version(versions):
-    if not versions: return None
-    try:
-        return sorted(versions, key=lambda v: Version(v))[-1]
-    except: return versions[-1]
+        async with session.get(url, timeout=12) as r:
 
-# ---------------------------------------------------------
-# MANDATORY JINA AI CHECKER
-# ---------------------------------------------------------
-def deep_check_deprecation_via_jina(package_name):
-    """
-    Mandatory UI check. Scrapes the NuGet page via Jina AI 
-    to find deprecation banners not yet reflected in the API.
-    """
-    jina_url = f"https://r.jina.ai/https://www.nuget.org/packages/{package_name}"
-    try:
-        # NuGet pages are heavy; 20s timeout ensures Jina finishes rendering
-        response = requests.get(jina_url, timeout=20)
-        if response.status_code != 200:
-            return False, None, []
+            if r.status == 200:
 
-        content = response.text.lower()
-        
-        # Explicit UI indicators from NuGet.org
-        ui_indicators = [
-            "this package has been deprecated",
-            "author has deprecated this package",
-            "is no longer maintained",
-            "legacy package",
-            "recommend using",
-            "this version is no longer supported"
-        ]
+                data = await r.json()
+                return data.get("versions", [])
 
-        is_deprecated = any(indicator in content for indicator in ui_indicators)
-        
-        if is_deprecated:
-            # Try to find the suggested alternative package name
-            match = re.search(r"recommended to use \[(.*?)\]", content)
-            alt = match.group(1) if match else "Check NuGet UI for manual migration"
-            return True, alt, ["UI-Detected Maintenance Warning"]
-            
-        return False, None, []
     except Exception as e:
-        print(f"\n[!] Jina scan failed for {package_name}: {e}")
-        return False, None, []
 
-def calculate_version_gap(installed, latest):
-    try:
-        v1, v2 = Version(installed), Version(latest)
-        return v2.major - v1.major
-    except: return 0
+        print(f"[ERROR] Version fetch failed for {package}: {e}")
 
-# ---------------------------------------------------------
-# MAIN EXECUTION
-# ---------------------------------------------------------
-def run():
-    print("\n🚀 Starting Mandatory Jina AI Forensic Scan...")
-    packages = load_json(AGGREGATED_FILE)
-    cache = load_json(CACHE_FILE)
+    return []
+
+# ----------------------------------------------------
+# JINA DEPRECATION CHECK
+# ----------------------------------------------------
+
+async def check_deprecation_live(session, package, version):
+
+    url = f"https://r.jina.ai/https://www.nuget.org/packages/{package}/{version}"
+
+    headers = {
+        "User-Agent": "Mozilla/5.0",
+        "X-Return-Format": "markdown"
+    }
+
+    retries = 3
+
+    for attempt in range(retries):
+
+        try:
+
+            await wait_for_jina_slot()
+
+            print(f"🔎 Scanning {package} {version}")
+
+            async with session.get(url, headers=headers, timeout=40) as r:
+
+                if r.status == 200:
+
+                    text = (await r.text()).lower()
+
+                    # STRICT BANNER DETECTION
+                    deprecated = False
+                    reasons = []
+
+                    if "this package has been deprecated" in text:
+                        deprecated = True
+                        reasons.append("package deprecated")
+
+                    elif "this version has been deprecated" in text:
+                        deprecated = True
+                        reasons.append("version deprecated")
+
+                    alt = None
+
+                    if deprecated:
+
+                        match = re.search(
+                            r"recommended\s+to\s+use\s+\[(.*?)\]",
+                            text
+                        )
+
+                        if match:
+                            alt = match.group(1)
+                        else:
+                            alt = "Manual Review Required"
+
+                    if deprecated:
+                        print(f"🚩 DEPRECATED → {package} {version}")
+                    else:
+                        print(f"✅ OK → {package} {version}")
+
+                    return deprecated, alt, reasons
+
+
+                elif r.status == 429:
+
+                    wait = random.randint(5, 8)
+                    print(f"⚠️ Rate limit hit. Waiting {wait}s")
+
+                    await asyncio.sleep(wait)
+
+
+                else:
+
+                    print(f"⚠️ Status {r.status} for {package}")
+                    await asyncio.sleep(2)
+
+        except Exception as e:
+
+            print(f"Retry {attempt+1} failed for {package}: {e}")
+            await asyncio.sleep(3)
+
+    print(f"❌ FAILED → {package} {version}")
+
+    return False, None, []
+
+# ----------------------------------------------------
+# PACKAGE PROCESSOR
+# ----------------------------------------------------
+
+async def process_package(session, pkg_name, installed_version, sources):
+
+    versions_task = fetch_versions(session, pkg_name)
+
+    depr_task = check_deprecation_live(
+        session,
+        pkg_name,
+        installed_version
+    )
+
+    versions, (deprecated, alt, reasons) = await asyncio.gather(
+        versions_task,
+        depr_task
+    )
+
+    latest = installed_version
+
+    if versions:
+
+        try:
+            latest = sorted(versions, key=lambda v: Version(v))[-1]
+        except:
+            latest = versions[-1]
+
+    return {
+        "name": pkg_name,
+        "installed_version": installed_version,
+        "latest_version": latest,
+        "deprecated": deprecated,
+        "alternate_package": alt,
+        "deprecation_reasons": reasons,
+        "sources": sources
+    }
+
+# ----------------------------------------------------
+# MAIN RUNNER
+# ----------------------------------------------------
+
+async def run_async():
+
+    raw_data = load_json(PACKAGES_CONFIG_JSON) + load_json(APP_CONFIG_JSON)
+
+    if not raw_data:
+        print("❌ No package data found.")
+        return
+
+    unique_packages = {}
+
+    for pkg in raw_data:
+
+        name = pkg.get("name")
+        version = pkg.get("installed_version", "0.0.0")
+        source_list = pkg.get("sources", [])
+
+        key = (name.lower(), version.lower())
+
+        if key not in unique_packages:
+
+            unique_packages[key] = {
+                "name": name,
+                "version": version,
+                "sources": set(source_list)
+            }
+
+        else:
+
+            unique_packages[key]["sources"].update(source_list)
+
+    print(f"\n🚀 Starting scan: {len(unique_packages)} packages\n")
+
     results = []
 
-    for pkg in tqdm(packages, desc="Analyzing Packages"):
-        name = pkg["name"]
-        installed_version = pkg["highest_version_found"]
+    async with aiohttp.ClientSession() as session:
 
-        # If it's in cache, we trust the previous deep scan
-        if name in cache:
-            latest_version = cache[name].get("latest_version")
-            deprecated = cache[name].get("deprecated", False)
-            alternate = cache[name].get("alternate_package")
-            reasons = cache[name].get("deprecation_reasons", [])
-        else:
-            # 1. Get versioning data
-            versions = fetch_versions(name)
-            latest_version = get_latest_version(versions)
-            
-            # 2. FORCE JINA AI CHECK (Mandatory for all unique packages)
-            deprecated, alternate, reasons = deep_check_deprecation_via_jina(name)
+        tasks = [
 
-            cache[name] = {
-                "latest_version": latest_version,
-                "deprecated": deprecated,
-                "alternate_package": alternate,
-                "deprecation_reasons": reasons
-            }
-            # Sleep to avoid rate limiting and allow Jina to breathe
-            sleep(1.0) 
+            process_package(
+                session,
+                info["name"],
+                info["version"],
+                list(info["sources"])
+            )
 
-        gap = calculate_version_gap(installed_version, latest_version) if latest_version else 0
+            for info in unique_packages.values()
+        ]
 
-        results.append({
-            "id": pkg["id"],
-            "name": name,
-            "installed_version": installed_version,
-            "latest_version": latest_version,
-            "version_gap": gap,
-            "deprecated": deprecated,
-            "alternate_package": alternate,
-            "deprecation_reasons": reasons,
-            "versions_found": pkg["versions_found"]
-        })
+        for task in tqdm(
+            asyncio.as_completed(tasks),
+            total=len(tasks),
+            desc="NuGet Scan"
+        ):
 
-    save_json(OUTPUT_FILE, results)
-    save_json(CACHE_FILE, cache)
-    print(f"\n✅ Total unique packages verified: {len(results)}")
+            data = await task
+            results.append(data)
+
+    save_json_atomic(OUTPUT_FILE, results)
+
+    cache = {
+        f"{r['name']}|{r['installed_version']}": r
+        for r in results
+    }
+
+    save_json_atomic(CACHE_FILE, cache)
+
+    # ------------------------------------------------
+    # REPORT
+    # ------------------------------------------------
+
+    print("\n🚩 Deprecated Packages\n")
+
+    deprecated_count = 0
+
+    for r in results:
+
+        if r["deprecated"]:
+
+            deprecated_count += 1
+
+            print(f"{r['name']} ({r['installed_version']})")
+
+    print("\n--------------------------------")
+
+    print(f"Total scanned : {len(results)}")
+    print(f"Deprecated    : {deprecated_count}")
+
+    print(f"\nMetadata saved → {OUTPUT_FILE}")
+
+# ----------------------------------------------------
+# ENTRY POINT
+# ----------------------------------------------------
+
+def run():
+    asyncio.run(run_async())
 
 if __name__ == "__main__":
     run()

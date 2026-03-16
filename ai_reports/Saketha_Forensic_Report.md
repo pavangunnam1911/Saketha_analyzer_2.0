@@ -1,60 +1,64 @@
-# Risk Assessment Report: Saketa Migration Tool
-**To:** Engineering Leadership, Architecture Steering Committee  
-**From:** Office of the Chief Technology Risk Officer (CTRO)  
-**Date:** October 26, 2023  
-**Subject:** Forensic Audit of Dependency Landscape and Policy Compliance
+# Engineering Risk & Compliance Audit Report: Saketa Migration Tool
+
+**Report Generated on: March 16, 2026**  
+**Auditor Role:** Chief Technology Risk Officer (CTRO)  
+**Status:** **CRITICAL**
 
 ---
 
-### 1. Executive Summary
-**Overall Risk Score: 🔴 CRITICAL**
+## 1. Executive Summary
+The Saketa Migration Tool is currently facing a **convergent risk event**. We have identified a significant "Technical Debt Trap" characterized by high-risk, outdated core dependencies (e.g., ADAL, outdated JSON handlers) coinciding with mandatory Microsoft API enforcement deadlines occurring in **~15 days**. Failure to remediate these dependencies will result in a total service outage for customers utilizing Microsoft Partner Center and Graph-integrated features starting **April 1, 2026**.
 
-The Saketa Migration Tool is currently facing a **convergence of technical debt and mandatory platform sunsets**. The intersection of multiple deprecated NuGet packages—which provide the foundational connectivity for SharePoint and data serialization—and the impending March 2026 Microsoft API enforcement deadlines creates a high probability of service disruption. Immediate architectural intervention is required to decouple the tool from legacy frameworks before Q1 2026.
+*   **Overall Risk Score:** **CRITICAL**
+*   **Primary Drivers:**
+    *   **Imminent Protocol Failure:** Mandatory MFA for Partner Center APIs (15 days remaining).
+    *   **Architecture Debt:** 15+ packages are 2+ major versions behind; critical security-sensitive libraries (ADAL) are officially EOL.
+    *   **Framework Obsolescence:** .NET 8/9 support windows are closing within 60–90 days.
 
 ---
 
-### 2. Verified Deprecated Dependencies
-The following packages have been identified as end-of-life or abandoned. These dependencies represent significant security and compliance risks.
+## 2. Verified Deprecated Dependencies
+These packages are confirmed as deprecated. Their continued use in the `SaketaMigrator` codebase is a direct violation of current security policies.
 
-| Package Name | Version | Verification Status | Forensic Risk |
+| Package Name | Installed Version | Source File(s) | Verification Status |
 | :--- | :--- | :--- | :--- |
-| `Microsoft.Data.OData` | 5.8.4 | ✅ Confirmed via NuGet API | **CRITICAL** (Legacy protocol) |
-| `NPOI` | 2.6.2 | ⚠️ Unmaintained - Community Flagged | **HIGH** (Supply chain risk) |
-| `System.Runtime.CompilerServices.Unsafe` | 6.1.2 | ⚠️ Unmaintained - Community Flagged | **HIGH** (Memory safety) |
-| `System.Security.AccessControl` | 6.0.0 | ⚠️ Unmaintained - Community Flagged | **HIGH** (Auth/Permission flaw) |
-
-*Audit Note: The presence of `Microsoft.Data.OData` is particularly concerning, as it utilizes legacy OData patterns incompatible with upcoming Graph API security standards.*
-
----
-
-### 3. Watchtower Policy Sync (Deadline Focus)
-Our monitoring systems have flagged a critical alignment between current tool dependencies and upcoming Microsoft Partner/Azure policy changes.
-
-| Policy Feature | Deadline | Impact on Migration Tool |
-| :--- | :--- | :--- |
-| **App+User MFA Enforcement** | 2026-04 | **High:** Current authentication logic for SharePoint connectivity will return 401/900421 errors post-deadline. |
-| **Reconciliation Logic (ReferenceId)** | 2026-04 | **High:** Existing string-based parsing logic for migration logs will fail when JSON schema is enforced. |
-| **Azure App Gateway v1** | 2026-04 | **Medium:** If the migration tool's traffic is proxied through v1 Gateways, connectivity will be severed. |
+| **Microsoft.Identity.Client** | 4.15.0.0 | `.../GraphClientBeta/app.config` | ⚠️ **EOL/Deprecated** |
+| **Microsoft.IdentityModel.Protocols** | 6.27.0 | `.../Services/packages.config` | ⚠️ **Unmaintained** |
+| **Microsoft.IdentityModel.Clients.ActiveDirectory** | 5.2.7.0 | `.../WPF.App/app.config` | ✅ **Confirmed (EOL)** |
+| **BouncyCastle.Crypto** | 1.8.1.0 | `.../WPF.App/app.config` | ⚠️ **Legacy** |
+| **Microsoft.Azure.KeyVault.Core** | 3.0.5.0 | `.../Services/app.config` | ✅ **Confirmed (EOL)** |
 
 ---
 
-### 4. Engineering Roadmap: Architectural Remediation
+## 3. Watchtower Policy Sync (Deadline Focus)
+The following live policy updates directly impact the codebase. 
 
-To mitigate the identified risks, the engineering team must execute the following roadmap:
-
-#### Phase 1: Decoupling and Modernization (Q4 2025 - Q1 2026)
-*   **Authentication Overhaul:** Immediately move away from legacy OData/ACS authentication methods in `Microsoft.Data.OData`. Implement **Microsoft Authentication Library (MSAL)** and update to the latest `Microsoft.Graph` SDK to ensure full MFA compliance by April 2026.
-*   **Data Serialization Migration:** Refactor all internal parsing logic currently utilizing `NPOI` and `System.Data` primitives to a modern JSON-first architecture. This is non-negotiable for compatibility with the new `ReferenceId` JSON structure defined in the March 2026 Policy updates.
-
-#### Phase 2: Dependency Sanitization (Concurrent)
-*   **Eliminate Abandoned Packages:** Replace `System.Security.AccessControl` and `System.Runtime.CompilerServices.Unsafe` with current, maintained versions (v9.0+ / v11.0.0-preview) or native .NET 9+ implementation features.
-*   **Framework Alignment:** Migrate the host application from .NET 8 (LTS) to the latest supported runtime (e.g., .NET 10 or current long-term service) to avoid the "End of Servicing" cliff in November 2026.
-
-#### Phase 3: Infrastructure Validation
-*   **Gateway Audit:** Validate all environment configurations for the Saketa Migration Tool. Any instances of Azure Application Gateway v1 must be provisioned to **v2 (SKU)** to prevent service outages in April 2026.
+| Platform | Deadline | Impact Window | Mapping to Tool |
+| :--- | :--- | :--- | :--- |
+| **Microsoft Partner Center** | **2026-04-01** | **15 Days** | MFA blocks for API calls will break all tenant management. |
+| **Microsoft Partner Center** | **2026-04-01** | **15 Days** | JSON schema change in `ReferenceId` will break billing sync. |
+| **Azure App Gateway v1** | **2026-04-01** | **15 Days** | Infrastructure ingress failure for migration proxies. |
+| **.NET 9 Support** | **2026-05-01** | **45 Days** | Security updates cease; urgent framework migration needed. |
 
 ---
 
-**Approval Required:**
-*   **CTO Action:** Approve immediate reallocation of Sprints 42-45 to prioritize the "Dependency Refactor & Security Hardening" workstream.
-*   **Risk Mitigation:** The Risk Management office will re-evaluate the risk score following the completion of Phase 1.
+## 4. Engineering Roadmap (Remediation Plan)
+
+### Phase 1: Emergency Compliance (Immediate, < 15 Days)
+1.  **MFA Authentication Upgrade:** Replace `Microsoft.IdentityModel.Clients.ActiveDirectory` (ADAL) with the latest `Microsoft.Identity.Client` (MSAL) v4.83.1+. This is non-negotiable for Partner Center compliance.
+2.  **Reconciliation Parser Patch:** Update `Saketa.SPMigrator.Services` logic to treat `ReferenceId` as a `System.Text.Json` object rather than a string. This will require a schema validation update to handle the new structured format.
+3.  **Infrastructure Migration:** Open a support ticket to migrate Azure App Gateway v1 to v2 to ensure no loss of connectivity on April 1st.
+
+### Phase 2: Technical Debt Reduction (30–60 Days)
+1.  **Framework Upgrade:** Migrate the entire solution from .NET 8/9 to .NET 10 (or current LTS stable). This must be followed by updating `Newtonsoft.Json` (v7.0.1 → v13.0.5) and `AutoMapper` (v6.0.2 → v16.1.1).
+2.  **Dependency Modernization:** 
+    *   Standardize all `System.Text.Json` versions to ensure compatibility across the repo.
+    *   Replace `BouncyCastle.Crypto` with `BouncyCastle.Cryptography`.
+    *   Remove `Microsoft.Azure.KeyVault.Core` and utilize the modern `Azure.Security.KeyVault` SDK.
+
+### Phase 3: Architectural Hardening (Ongoing)
+*   Implement a "Dependency Health Dashboard" to block builds that include packages with a `version_gap >= 2`.
+*   Transition from local `app.config` credential storage to Managed Identity for all Azure-integrated features.
+
+---
+**CTRO Sign-off:** *The identified risks pose a direct threat to business continuity. Authorization for immediate allocation of 20% of engineering bandwidth toward Phase 1 is mandatory.*

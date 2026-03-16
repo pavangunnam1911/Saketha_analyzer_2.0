@@ -1,3 +1,5 @@
+
+
 import json
 import os
 import datetime
@@ -19,6 +21,8 @@ ROADMAP_FILE = BASE_DIR / "risk" / "tech_roadmap.json"
 OUTPUT_FOLDER = BASE_DIR / "ai_reports"
 # Changed to .md for better readability
 OUTPUT_MD = OUTPUT_FOLDER / "Saketha_Forensic_Report.md"
+
+current_date = datetime.datetime.now().strftime("%B %d, %Y")
 
 def load_data():
     packages = []
@@ -48,8 +52,20 @@ def run():
     print("\n🕵️ [STAGE 1: AUDIT] Identifying Deprecated Packages...")
     prompt_1 = f"""
     ROLE: Enterprise Dependency Auditor.
-    TASK: Identify ONLY deprecated/EOL packages from this list: {json.dumps(all_packages)}.
-    Cross-reference with known NuGet deprecation patterns.
+    CURRENT DATE: {current_date}
+    DATA: {json.dumps(all_packages)}
+
+    TASK: Evaluate the 'risk_level' and 'deprecated' status for each package using these strict rules:
+
+    1. FALSE POSITIVE CHECK: If a package is flagged as 'deprecated': true, but the 'installed_version' is EQUAL TO or HIGHER than the version mentioned in the deprecation reason, mark it as "STABLE (LEGACY CLEAN)".
+    - Example: If NPOI 2.6.1 is deprecated but 'installed_version' is 2.6.2, it is NOT a risk.
+
+    2. VERSION GAP ANALYSIS: 
+    - Compare 'installed_version' vs 'latest_version'. 
+    - If the gap is >= 2 major versions, flag as "TECHNICAL DEBT".
+
+    3. FINAL JUDGMENT: 
+    - List only packages that are ACTUALLY deprecated at their CURRENT installed version.
     """
     response_1 = chat.send_message(prompt_1)
 
@@ -59,6 +75,7 @@ def run():
     ROLE: Cloud Platform Risk Architect.
     TASK: Analyze these live policy updates found by the Watchtower: {json.dumps(policy_intel)}.
     Determine specific breaking changes for SharePoint, OneDrive, and Teams.
+    This is our current date: {current_date}
     """
     response_2 = chat.send_message(prompt_2)
 
@@ -70,7 +87,8 @@ def run():
     
     TASK:
     Generate a professional, high-fidelity Markdown Risk Report for the Saketa Migration Tool.
-    
+    Explicitly state 'Report Generated on: {current_date}'
+    Use the date to check how many days are left for those retirements and legacy warnings.
     COMPONENTS TO INCLUDE:
     1. **Executive Summary**: Overall risk score (CRITICAL/HIGH/MEDIUM) based on both dependencies and live policy changes.
     2. **Verified Deprecated Dependencies**: 
@@ -102,3 +120,5 @@ def run():
 
 if __name__ == "__main__":
     run()
+    #     current_date = datetime.datetime.now().strftime("%B %d, %Y")
+    # - Explicitly state 'Report Generated on: {current_date}'.

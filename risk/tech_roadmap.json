@@ -2,52 +2,59 @@
   "threats": [
     {
       "platform": "Microsoft Partner Center",
-      "feature_or_api": "App+User API access (MFA enforcement)",
+      "feature_or_api": "Partner Center APIs (App+User)",
       "deadline": "2026-04",
-      "impact_summary": "All API calls made without multifactor authentication (MFA) will be blocked, resulting in 401 response codes and 900421 errors.",
+      "impact_summary": "Full enforcement of MFA; API calls without a valid MFA token will be blocked with a 401 response code.",
       "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
     },
     {
       "platform": "Microsoft Partner Center",
-      "feature_or_api": "Reconciliation files (ReferenceId attribute)",
+      "feature_or_api": "ReferenceId attribute in Reconciliation files",
       "deadline": "2026-04",
-      "impact_summary": "The ReferenceId attribute in Billed/Unbilled Reconciliation files changes to a structured JSON format. Existing string-based parsing logic will fail.",
+      "impact_summary": "Attribute format is changing to a structured JSON object; existing logic parsing it as a string will break.",
       "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
     },
     {
-      "platform": "Microsoft Azure",
-      "feature_or_api": "Azure Application Gateway v1",
-      "deadline": "2026-04",
-      "impact_summary": "Azure Application Gateway v1 will be retired. Transition to v2 is required.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+      "platform": "Microsoft",
+      "feature_or_api": "Extended Service Terms (EST)",
+      "deadline": "2026-05",
+      "impact_summary": "Enforcement of subscription renewal/cancellation behavior for expired license-based subscriptions begins.",
+      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
     },
     {
       "platform": ".NET",
       "feature_or_api": ".NET 9",
       "deadline": "2026-05",
-      "impact_summary": "End of servicing for .NET 9. Systems must migrate to a supported version to receive security updates.",
+      "impact_summary": "End of support for .NET 9; no new security or non-security updates will be provided.",
       "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
-      "platform": "Microsoft SharePoint",
-      "feature_or_api": "SharePoint Server 2016 / 2019 / SharePoint Designer 2013",
-      "deadline": "2026-07",
-      "impact_summary": "These products reach end of support. No new security or non-security updates will be available.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
-    },
-    {
-      "platform": "Microsoft Office",
-      "feature_or_api": "Office 2021 (All versions/LTSC)",
+      "platform": "Microsoft",
+      "feature_or_api": "Office 2021 (All products)",
       "deadline": "2026-10",
-      "impact_summary": "Office 2021 suite products (Word, Excel, Outlook, etc.) reach end of support/retirement.",
+      "impact_summary": "End of support; includes Access, Excel, OneNote, Outlook, PowerPoint, Project, Publisher, Visio, and Word 2021.",
       "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
       "platform": ".NET",
       "feature_or_api": ".NET 8 (LTS)",
       "deadline": "2026-11",
-      "impact_summary": "End of servicing for .NET 8 (LTS). Transition to a later version is required.",
+      "impact_summary": "End of support for .NET 8 Long Term Support version.",
       "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": "Azure",
+      "feature_or_api": "Azure Application Gateway v1",
+      "deadline": "2026-04",
+      "impact_summary": "Retirement of Application Gateway v1; users must transition to v2.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": "Google Drive",
+      "feature_or_api": "enforceExpansiveAccess query parameter",
+      "deadline": "2026-02",
+      "impact_summary": "Parameter is deprecated; developers must migrate to 'folders with limited access' settings.",
+      "source_url": "https://developers.google.com/workspace/drive/release-notes"
     }
   ]
 }

@@ -1,60 +1,11 @@
 {
   "threats": [
     {
-      "platform": "Microsoft Partner Center",
-      "feature_or_api": "Partner Center APIs (App+User)",
-      "deadline": "2026-04",
-      "impact_summary": "Full enforcement of MFA; API calls without a valid MFA token will be blocked with a 401 response code.",
-      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
-    },
-    {
-      "platform": "Microsoft Partner Center",
-      "feature_or_api": "ReferenceId attribute in Reconciliation files",
-      "deadline": "2026-04",
-      "impact_summary": "Attribute format is changing to a structured JSON object; existing logic parsing it as a string will break.",
-      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
-    },
-    {
-      "platform": "Microsoft",
-      "feature_or_api": "Extended Service Terms (EST)",
-      "deadline": "2026-05",
-      "impact_summary": "Enforcement of subscription renewal/cancellation behavior for expired license-based subscriptions begins.",
-      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
-    },
-    {
-      "platform": ".NET",
-      "feature_or_api": ".NET 9",
-      "deadline": "2026-05",
-      "impact_summary": "End of support for .NET 9; no new security or non-security updates will be provided.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
-    },
-    {
-      "platform": "Microsoft",
-      "feature_or_api": "Office 2021 (All products)",
-      "deadline": "2026-10",
-      "impact_summary": "End of support; includes Access, Excel, OneNote, Outlook, PowerPoint, Project, Publisher, Visio, and Word 2021.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
-    },
-    {
-      "platform": ".NET",
-      "feature_or_api": ".NET 8 (LTS)",
-      "deadline": "2026-11",
-      "impact_summary": "End of support for .NET 8 Long Term Support version.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
-    },
-    {
-      "platform": "Azure",
-      "feature_or_api": "Azure Application Gateway v1",
-      "deadline": "2026-04",
-      "impact_summary": "Retirement of Application Gateway v1; users must transition to v2.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
-    },
-    {
-      "platform": "Google Drive",
-      "feature_or_api": "enforceExpansiveAccess query parameter",
+      "platform": "Windows",
+      "feature_or_api": "Secure Boot Certificates",
       "deadline": "2026-02",
-      "impact_summary": "Parameter is deprecated; developers must migrate to 'folders with limited access' settings.",
-      "source_url": "https://developers.google.com/workspace/drive/release-notes"
+      "impact_summary": "Existing Secure Boot certificates are expiring. Failure to deploy new certificates may result in device boot failures or readiness issues for IT-managed devices.",
+      "source_url": "https://support.microsoft.com/en-au/topic/updates-and-announcements-313b5279-2a3b-438a-83a5-3d5e2c5fc4a3"
     }
   ]
 }

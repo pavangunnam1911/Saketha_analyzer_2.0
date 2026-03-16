@@ -3,7 +3,6 @@ import asyncio
 import aiohttp
 import re
 import time
-import random
 from pathlib import Path
 from packaging.version import Version
 from tqdm import tqdm
@@ -22,7 +21,7 @@ OUTPUT_FILE = METADATA_FOLDER / "packages_metadata.json"
 CACHE_FILE = METADATA_FOLDER / "nuget_cache.json"
 
 # ----------------------------------------------------
-# JINA RATE LIMIT CONFIG
+# JINA RATE LIMIT
 # ----------------------------------------------------
 
 JINA_REQUESTS_PER_MINUTE = 20
@@ -106,9 +105,9 @@ async def check_deprecation_live(session, package, version):
         "X-Return-Format": "markdown"
     }
 
-    retries = 3
+    retry_count = 0
 
-    for attempt in range(retries):
+    while True:
 
         try:
 
@@ -118,21 +117,21 @@ async def check_deprecation_live(session, package, version):
 
             async with session.get(url, headers=headers, timeout=40) as r:
 
+                # SUCCESS
                 if r.status == 200:
 
                     text = (await r.text()).lower()
 
-                    # STRICT BANNER DETECTION
                     deprecated = False
                     reasons = []
 
                     if "this package has been deprecated" in text:
                         deprecated = True
-                        reasons.append("package deprecated")
+                        reasons.append("UI banner: package deprecated")
 
-                    elif "this version has been deprecated" in text:
+                    if "this version has been deprecated" in text:
                         deprecated = True
-                        reasons.append("version deprecated")
+                        reasons.append("UI banner: version deprecated")
 
                     alt = None
 
@@ -148,35 +147,74 @@ async def check_deprecation_live(session, package, version):
                         else:
                             alt = "Manual Review Required"
 
-                    if deprecated:
-                        print(f"🚩 DEPRECATED → {package} {version}")
+                        print(
+                            f"🚩 DEPRECATED → {package} {version} "
+                            f"| Indicator: {', '.join(reasons)}"
+                        )
+
                     else:
+
                         print(f"✅ OK → {package} {version}")
 
                     return deprecated, alt, reasons
 
 
+                # RATE LIMIT
                 elif r.status == 429:
 
-                    wait = random.randint(5, 8)
-                    print(f"⚠️ Rate limit hit. Waiting {wait}s")
+                    retry_count += 1
+                    wait = 10 * retry_count
+
+                    print(
+                        f"⚠️ 429 Rate Limit for {package}. "
+                        f"Retrying in {wait}s"
+                    )
 
                     await asyncio.sleep(wait)
 
+                    continue
 
+
+                # OTHER HTTP ERROR
                 else:
 
-                    print(f"⚠️ Status {r.status} for {package}")
-                    await asyncio.sleep(2)
+                    retry_count += 1
+
+                    if retry_count > 5:
+
+                        print(
+                            f"❌ FAILED → {package} "
+                            f"after {retry_count} retries"
+                        )
+
+                        return False, None, []
+
+                    wait = 5 * retry_count
+
+                    print(
+                        f"⚠️ Status {r.status} for {package}. "
+                        f"Retrying in {wait}s"
+                    )
+
+                    await asyncio.sleep(wait)
 
         except Exception as e:
 
-            print(f"Retry {attempt+1} failed for {package}: {e}")
-            await asyncio.sleep(3)
+            retry_count += 1
 
-    print(f"❌ FAILED → {package} {version}")
+            if retry_count > 5:
 
-    return False, None, []
+                print(f"❌ ERROR → {package}: {e}")
+                return False, None, []
+
+            wait = 5 * retry_count
+
+            print(
+                f"Retry {retry_count} for {package} "
+                f"in {wait}s | {e}"
+            )
+
+            await asyncio.sleep(wait)
 
 # ----------------------------------------------------
 # PACKAGE PROCESSOR
@@ -286,10 +324,6 @@ async def run_async():
 
     save_json_atomic(CACHE_FILE, cache)
 
-    # ------------------------------------------------
-    # REPORT
-    # ------------------------------------------------
-
     print("\n🚩 Deprecated Packages\n")
 
     deprecated_count = 0
@@ -300,7 +334,10 @@ async def run_async():
 
             deprecated_count += 1
 
-            print(f"{r['name']} ({r['installed_version']})")
+            print(
+                f"{r['name']} ({r['installed_version']}) "
+                f"| Indicator: {', '.join(r['deprecation_reasons'])}"
+            )
 
     print("\n--------------------------------")
 

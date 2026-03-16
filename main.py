@@ -7,6 +7,7 @@ from aggregator.packages_sorter import run as aggregate_packages
 from metadata.nuget_lookup import run as nuget_lookup
 from riskengine.risk_analyzer import run as risk_engine
 from ai.ai_risk_analyzer import run as ai_analysis
+from notifier.outlook_mailer import send_forensic_report
 
 # ---------------------------------
 # PROJECT ROOT TO SCAN
@@ -95,10 +96,14 @@ def run_pipeline():
     print("\n🤖 Gemini is analyzing the technical debt...")
     ai_analysis()
 
+    print(f"Final Report: {BASE_DIR / 'ai_reports' / 'ai_dependency_report.txt'}\n")
+
+    print("\nSTEP 6 → Outlook Notification Service")
+    send_forensic_report()
+
     print("\n" + "="*40)
     print("✅ PIPELINE COMPLETED SUCCESSFULLY")
     print("="*40)
-    print(f"Final Report: {BASE_DIR / 'ai_reports' / 'ai_dependency_report.txt'}\n")
 
 # ---------------------------------
 # ENTRY POINT

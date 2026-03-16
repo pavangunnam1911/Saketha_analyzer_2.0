@@ -20,7 +20,7 @@ RISK_REPORT = BASE_DIR / "risk" / "packages_risk_report.json"
 ROADMAP_FILE = BASE_DIR / "risk" / "tech_roadmap.json"
 OUTPUT_FOLDER = BASE_DIR / "ai_reports"
 # Changed to .md for better readability
-OUTPUT_MD = OUTPUT_FOLDER / "Saketha_Forensic_Report.md"
+OUTPUT_MD = OUTPUT_FOLDER / "Saketa_Forensic_Report.md"
 
 current_date = datetime.datetime.now().strftime("%B %d, %Y")
 
@@ -40,7 +40,7 @@ def load_data():
 
 def run():
     print("\n" + "🚀" * 20)
-    print(" SAKETHA MIGRATION ANALYZER: AGENTIC LOOP")
+    print(" SAKETA MIGRATION ANALYZER: AGENTIC LOOP")
     print("🚀" * 20)
 
     all_packages, policy_intel = load_data()

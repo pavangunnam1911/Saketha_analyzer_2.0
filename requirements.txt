@@ -44,3 +44,7 @@ uvicorn>=0.27.0
 aiohttp
 aiolimiter
 async-timeout
+
+markdown2
+
+pywin32

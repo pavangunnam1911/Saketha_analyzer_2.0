@@ -1,5 +1,23 @@
 [
   {
+    "package_id": "Microsoft.IdentityModel.Clients.ActiveDirectory@5.2.7.0",
+    "name": "Microsoft.IdentityModel.Clients.ActiveDirectory",
+    "installed_version": "5.2.7.0",
+    "latest_version": "5.3.0",
+    "version_gap": 0,
+    "deprecated": true,
+    "alternate_package": "Manual Review Required",
+    "deprecation_reasons": [
+      "UI banner: package deprecated"
+    ],
+    "risk_level": "DEPRECATED",
+    "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+    ]
+  },
+  {
     "package_id": "Microsoft.Identity.Client@4.77.0",
     "name": "Microsoft.Identity.Client",
     "installed_version": "4.77.0",
@@ -65,10 +83,10 @@
     "risk_level": "DEPRECATED",
     "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
     ]
   },
   {
@@ -85,26 +103,8 @@
     "risk_level": "DEPRECATED",
     "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
-    ]
-  },
-  {
-    "package_id": "Microsoft.IdentityModel.Clients.ActiveDirectory@5.2.7.0",
-    "name": "Microsoft.IdentityModel.Clients.ActiveDirectory",
-    "installed_version": "5.2.7.0",
-    "latest_version": "5.3.0",
-    "version_gap": 0,
-    "deprecated": true,
-    "alternate_package": "Manual Review Required",
-    "deprecation_reasons": [
-      "UI banner: package deprecated"
-    ],
-    "risk_level": "DEPRECATED",
-    "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   {
@@ -121,8 +121,8 @@
     "risk_level": "DEPRECATED",
     "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   {
@@ -139,22 +139,22 @@
     "risk_level": "DEPRECATED",
     "forensic_reason": "LEGACY PACKAGE: UI banner: package deprecated",
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
   {

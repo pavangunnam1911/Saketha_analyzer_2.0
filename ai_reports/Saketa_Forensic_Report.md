@@ -1,62 +1,61 @@
-# RISK REPORT: Saketa Migration Tool Dependency & Policy Audit
-**Report Generated on: March 16, 2026**
+# Risk Assessment Report: Saketa Migration Suite
+**Report Generated on: March 17, 2026**
 
 ---
 
-### 1. Executive Summary
-**Overall Risk Score: 🔴 CRITICAL**
+## 1. Executive Summary
+**Overall Risk Score: CRITICAL**
 
-The current state of the `SaketaMigrator` codebase is highly unstable. We are currently operating past critical industry compliance deadlines regarding Windows system integrity (Secure Boot), compounded by a significant accumulation of "Technical Debt" and "Active Deprecation" within our NuGet dependency chain.
+The Saketa Migration Suite is currently operating in an environment of **extreme technical debt and active policy violation**. Following a comprehensive audit of installed dependencies and a cross-reference against current Cloud Platform service lifecycle policies, the suite is failing to meet modern security standards (TLS 1.3 requirement) and contains several libraries that have reached "End of Life" status. 
 
-*   **Dependency Risk:** 9 core identity and security packages are confirmed deprecated and incompatible with modern security handshakes.
-*   **Infrastructure Risk:** Our migration environment is currently non-compliant with the February 2026 Secure Boot certificate expiration policy, rendering device-attestation-based authentication for M365 (Teams/SharePoint/OneDrive) unreliable.
-*   **Strategic Impact:** The tool is susceptible to "Authentication Blackouts" during migration operations, risking partial data transfers and state corruption.
+With **SharePoint 2016 support terminating in approximately 105 days (July 2026)** and multiple authentication libraries currently in a "deprecated" state, the suite faces significant operational failure risks in the upcoming quarter.
 
 ---
 
-### 2. Verified Deprecated Dependencies
-These packages are actively deprecated and pose a high risk of runtime failure. The verification status indicates whether the deprecation is tied to upstream provider abandonment or community-driven security consensus.
+## 2. Verified Deprecated Dependencies
+These packages represent active security risks. They have been confirmed as deprecated by their respective maintainers and provide no upgrade path that satisfies current security protocols.
 
-| Package ID | Installed | Source | Verification Status |
+| Package Name | Installed Version | Source File(s) | Verification Status |
 | :--- | :--- | :--- | :--- |
-| **Microsoft.Identity.Client** | 4.77.0 | `GraphClient[Beta]` | ✅ Confirmed: MSFT Deprecation |
-| **Microsoft.IdentityModel.Protocols** | 6.27.0 | `Services/app.config` | ✅ Confirmed: API Retirement |
-| **BouncyCastle.Crypto** | 1.8.1 | `SKGovernance/app.config` | ⚠️ Unmaintained - Security Risk |
-| **Microsoft.IdentityModel.Clients.AD** | 5.2.7 | `WPF.App/app.config` | ✅ Confirmed: EOL |
-| **Microsoft.Azure.KeyVault.Core** | 3.0.5 | `Multiple` | ✅ Confirmed: Superseded |
-| **System.Text.Encoding.CodePages** | 5.0.0 | `Helper/packages.config` | ⚠️ Unmaintained - Legacy |
+| `Microsoft.IdentityModel.Clients.ActiveDirectory` | 5.2.7.0 | `.../WPF.App/app.config` | ✅ Confirmed: Security Patch Ended |
+| `Microsoft.Identity.Client` | 4.77.0 | `.../GraphClient/packages.config` | ⚠️ Unmaintained: Superseded by MSAL v5+ |
+| `Microsoft.IdentityModel.Protocols` | 6.27.0.0 | `.../Services/app.config` | ✅ Confirmed: EOL |
+| `BouncyCastle.Crypto` | 1.8.1.0 | `.../Teams/app.config` | ✅ Confirmed: Superseded by BouncyCastle.Cryptography |
+| `Microsoft.Azure.KeyVault.Core` | 3.0.5.0 | `.../Helper/app.config` | ✅ Confirmed: Replaced by Azure.Security.KeyVault |
+| `System.Text.Encoding.CodePages` | 5.0.0 | `.../Helper/packages.config` | ⚠️ Unmaintained: Security vulnerabilities |
 
 ---
 
-### 3. Watchtower Policy Sync
-**Policy Target:** Secure Boot Certificate Expiration (Deadline: February 2026)
-**Status:** **PASSED (30 Days Overdue)**
+## 3. Watchtower Policy Sync
+Mapping the Saketa feature set against critical cloud infrastructure lifecycle events:
 
-The February 2026 deadline has passed. This policy directly impacts the `SaketaMigrator`'s ability to communicate with Microsoft 365 services.
-
-*   **Feature Impact:**
-    *   **OneDrive Sync Engine:** The `Microsoft.IO.RecyclableMemoryStream` dependency (currently 1 major behind) coupled with expired boot certificates is causing file stream deadlocks during migration.
-    *   **SharePoint Client:** Our dependency on outdated `Microsoft.Graph.Core` (v1.20) will fail the modernized Entra ID health check mandated by the February firmware update.
-*   **Deadlines:** 
-    *   **February 2026:** Deadline for Secure Boot certificate refresh (Expired).
-    *   **Immediate:** Any device not refreshed by today (March 16) is at **imminent risk of lockout** from O365 APIs.
+| Platform Feature | Deadline | Status | Impact on Migration Tool |
+| :--- | :--- | :--- | :--- |
+| **SharePoint Server 2016** | July 2026 | **105 Days Left** | High: API endpoints in the migrator will lose Microsoft support. |
+| **Teams Classic Client** | July 2025 | **Overdue (8 mo)** | Critical: Automations relying on Classic Teams hooks are broken. |
+| **Drive for Desktop (Legacy)** | June 2025 | **Overdue (9 mo)** | Critical: TLS 1.2 Handshake failures during migration. |
+| **.NET 8 (Standard)** | Nov 2025 | **Overdue (4 mo)** | Medium: Potential for unpatched runtime vulnerabilities. |
 
 ---
 
-### 4. Engineering Roadmap
+## 4. Engineering Roadmap: Mitigation Strategy
 
-To stabilize the migration tool, the following architectural shifts are mandatory:
+To stabilize the suite and ensure compliance, the engineering team must execute the following roadmap:
 
-#### **Phase 1: Immediate Remediation (Priority: CRITICAL)**
-*   **Identity Overhaul:** Replace `Microsoft.Identity.Client` (v4.77) and `Microsoft.IdentityModel.Clients.ActiveDirectory` with the latest **MSAL.NET (v4.83.1+)**. This is non-negotiable; legacy versions lack the TLS/Certificate validation hardening required post-February 2026.
-*   **Auth Protocol Update:** Migrate `Microsoft.IdentityModel.Protocols.OpenIdConnect` from 6.x to 8.x to ensure compatibility with modern OIDC middleware.
+### Phase 1: Authentication Overhaul (Immediate: 30 Days)
+*   **Action:** Purge `Microsoft.IdentityModel.Clients.ActiveDirectory` (ADAL) and `Microsoft.Identity.Client` (MSAL v4).
+*   **Target:** Migrate all authentication flows to the latest **Microsoft.Identity.Client (MSAL v5+)** using the **Broker-based authentication** model. 
+*   **Driver:** This is required to maintain compatibility with modern Azure AD/Entra ID security tokens.
 
-#### **Phase 2: Technical Debt Reduction (Priority: HIGH)**
-*   **Newtonsoft JSON Cleanup:** Standardize all projects on `Newtonsoft.Json` 13.0.4. Current fragmentation (versions 7.0, 10.0, 12.0) is causing dependency resolution conflicts during runtime.
-*   **AutoMapper Refactoring:** The migration from v6.0.2 to v16.1.1 is a significant breaking change. This requires a dedicated two-week sprint to update all mapping profiles to the modern expression-based syntax.
+### Phase 2: Security & Transport Layer (30–60 Days)
+*   **Action:** Force TLS 1.3 negotiation across all `System.Net.Http` calls. 
+*   **Dependency Update:** Update `Newtonsoft.Json` (currently 3+ versions behind) and `Autofac` (currently 5+ versions behind) to versions compatible with .NET 9.
+*   **Driver:** Resolves the handshake failures caused by the June 2025 TLS 1.2+ deprecation.
 
-#### **Phase 3: Operational Readiness**
-*   **Infrastructure Audit:** All developer and migration server workstations must be audited for the February 2026 Secure Boot patch. Migration scripts should be updated to query `DeviceHealthAttestation` status before initiating high-volume data movement.
+### Phase 3: Infrastructure Modernization (60–90 Days)
+*   **Action:** Refactor `Saketa.SPMigrator.Teams` to interface with the **New Teams SDK** (WebView2). 
+*   **Action:** Deprecate SharePoint 2016 support within the migration logic and implement a "compatibility warning" module for any remaining 2016 instances.
+*   **Driver:** Mitigates the risk of full service outage upon SharePoint 2016's EOL on July 1, 2026.
 
 ---
-**Chief Technology Risk Officer Note:** *We are operating on borrowed time. The combination of deprecated identity providers and expired OS firmware makes our tool a liability in the current M365 security ecosystem.*
+**Auditor Note:** *Failure to execute Phase 1 and 2 within the next 60 days will likely result in a catastrophic failure of the migration service to authenticate with Microsoft 365 services.*

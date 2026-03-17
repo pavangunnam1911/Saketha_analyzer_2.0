@@ -1,0 +1,26 @@
+trigger:
+- main
+
+pr:
+- main
+
+pool:
+  vmImage: 'windows-latest' # This asks Microsoft for a fresh temporary PC
+
+steps:
+- task: UsePythonVersion@0
+  inputs:
+    versionSpec: '3.x'
+
+- script: |
+    pip install -r requirements.txt
+  displayName: 'Install Dependencies'
+
+- script: |
+    python main.py
+  displayName: 'Run Sentinel Forensic Suite'
+  env:
+    # This links the cloud "Secret" to your Python script
+    MAIL_USER: $(MAIL_USER)
+    MAIL_PASS: $(MAIL_PASS)
+    GEMINI_API_KEY: $(GEMINI_API_KEY)

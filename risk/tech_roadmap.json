@@ -1,11 +1,39 @@
 {
   "threats": [
     {
-      "platform": "Windows",
-      "feature_or_api": "Secure Boot Certificates",
-      "deadline": "2026-02",
-      "impact_summary": "Existing Secure Boot certificates are expiring. Failure to deploy new certificates may result in device boot failures or readiness issues for IT-managed devices.",
-      "source_url": "https://support.microsoft.com/en-au/topic/updates-and-announcements-313b5279-2a3b-438a-83a5-3d5e2c5fc4a3"
+      "platform": ".NET",
+      "feature_or_api": ".NET 8 (Standard Support)",
+      "deadline": "2025-11",
+      "impact_summary": ".NET 8 reaches end of support. Applications must migrate to .NET 9 or the next Long Term Support (LTS) version to continue receiving security updates.",
+      "source_url": "https://dotnet.microsoft.com/platform/support/policy"
+    },
+    {
+      "platform": "SharePoint",
+      "feature_or_api": "SharePoint Server 2016",
+      "deadline": "2026-07",
+      "impact_summary": "Extended support for SharePoint Server 2016 ends. Organizations must migrate to SharePoint Subscription Edition or SharePoint Online.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/products/sharepoint-server-2016"
+    },
+    {
+      "platform": "Teams",
+      "feature_or_api": "Teams Classic Client",
+      "deadline": "2025-07",
+      "impact_summary": "Microsoft will end support for the Teams Classic client. Organizations must fully transition to the 'New Teams' client to maintain functionality.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoftteams/new-teams-desktop-client-install"
+    },
+    {
+      "platform": "Google Drive",
+      "feature_or_api": "Drive for Desktop (legacy versions)",
+      "deadline": "2025-06",
+      "impact_summary": "Deprecation of older Drive for Desktop versions requiring TLS 1.2 or lower. Mandatory update to maintain sync capabilities.",
+      "source_url": "https://developers.google.com/workspace/drive/release-notes"
+    },
+    {
+      "platform": "Slack",
+      "feature_or_api": "Slack Desktop App (Windows 7/8/8.1)",
+      "deadline": "2025-01",
+      "impact_summary": "End of support for Slack Desktop application on older Windows OS versions. Users must upgrade the OS or move to browser-based access.",
+      "source_url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes"
     }
   ]
 }

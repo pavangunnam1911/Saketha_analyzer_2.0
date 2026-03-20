@@ -2,38 +2,38 @@
   "threats": [
     {
       "platform": ".NET",
-      "feature_or_api": ".NET 8 (Standard Support)",
-      "deadline": "2025-11",
-      "impact_summary": ".NET 8 reaches end of support. Applications must migrate to .NET 9 or the next Long Term Support (LTS) version to continue receiving security updates.",
-      "source_url": "https://dotnet.microsoft.com/platform/support/policy"
+      "feature_or_api": ".NET 8 (Standard Term Support)",
+      "deadline": "2026-05",
+      "impact_summary": "End of support for .NET 8. Applications must migrate to .NET 9 or later to continue receiving security patches.",
+      "source_url": "https://dotnet.microsoft.com/en-us/platform/support/policy"
     },
     {
       "platform": "SharePoint",
       "feature_or_api": "SharePoint Server 2016",
       "deadline": "2026-07",
-      "impact_summary": "Extended support for SharePoint Server 2016 ends. Organizations must migrate to SharePoint Subscription Edition or SharePoint Online.",
+      "impact_summary": "Extended support ends for SharePoint Server 2016. On-premises environments will no longer receive security updates.",
       "source_url": "https://learn.microsoft.com/en-us/lifecycle/products/sharepoint-server-2016"
     },
     {
-      "platform": "Teams",
-      "feature_or_api": "Teams Classic Client",
-      "deadline": "2025-07",
-      "impact_summary": "Microsoft will end support for the Teams Classic client. Organizations must fully transition to the 'New Teams' client to maintain functionality.",
-      "source_url": "https://learn.microsoft.com/en-us/microsoftteams/new-teams-desktop-client-install"
-    },
-    {
       "platform": "Google Drive",
-      "feature_or_api": "Drive for Desktop (legacy versions)",
+      "feature_or_api": "Drive API v2",
       "deadline": "2025-06",
-      "impact_summary": "Deprecation of older Drive for Desktop versions requiring TLS 1.2 or lower. Mandatory update to maintain sync capabilities.",
-      "source_url": "https://developers.google.com/workspace/drive/release-notes"
+      "impact_summary": "Google is sunsetting Drive API v2. Applications still calling v2 endpoints will experience breaking failures.",
+      "source_url": "https://developers.google.com/drive/api/guides/ref-v2-deprecations"
     },
     {
       "platform": "Slack",
-      "feature_or_api": "Slack Desktop App (Windows 7/8/8.1)",
+      "feature_or_api": "Legacy Workspace Apps",
+      "deadline": "2025-09",
+      "impact_summary": "Legacy Slack app configurations will be disabled in favor of granular permissions and Socket Mode.",
+      "source_url": "https://api.slack.com/changelog/2024-09-deprecating-legacy-workspace-apps"
+    },
+    {
+      "platform": "OneDrive",
+      "feature_or_api": "OneDrive Sync App for Windows 7/8/8.1",
       "deadline": "2025-01",
-      "impact_summary": "End of support for Slack Desktop application on older Windows OS versions. Users must upgrade the OS or move to browser-based access.",
-      "source_url": "https://slack.com/help/articles/115004846068-Slack-updates-and-changes"
+      "impact_summary": "OneDrive sync client support for older Windows versions is fully discontinued, leading to authentication errors.",
+      "source_url": "https://support.microsoft.com/en-us/office/onedrive-system-requirements-cc0cb2b8-f446-445d-9b53-467439567990"
     }
   ]
 }

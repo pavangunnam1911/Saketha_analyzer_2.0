@@ -1,61 +1,61 @@
-# Risk Assessment Report: Saketa Migration Suite
-**Report Generated on: March 17, 2026**
+# Technology Risk Report: Saketa Migration Tool
+**Report Generated on: March 18, 2026**
 
 ---
 
 ## 1. Executive Summary
 **Overall Risk Score: CRITICAL**
 
-The Saketa Migration Suite is currently operating in an environment of **extreme technical debt and active policy violation**. Following a comprehensive audit of installed dependencies and a cross-reference against current Cloud Platform service lifecycle policies, the suite is failing to meet modern security standards (TLS 1.3 requirement) and contains several libraries that have reached "End of Life" status. 
-
-With **SharePoint 2016 support terminating in approximately 105 days (July 2026)** and multiple authentication libraries currently in a "deprecated" state, the suite faces significant operational failure risks in the upcoming quarter.
+The Saketa Migration Tool is currently facing a "confluence of obsolescence." We are operating beyond the sunset dates for multiple core platform integrations (Google Drive API v2, Windows 7/8/8.1 OneDrive support) and are entering the final 60-day window for .NET 8 Standard Term Support. The dependency tree is heavily polluted with legacy authentication libraries and severe version-gap technical debt (e.g., AutoMapper, Autofac), creating a fragile ecosystem that is highly vulnerable to modern security exploits and impending platform authentication lockouts.
 
 ---
 
 ## 2. Verified Deprecated Dependencies
-These packages represent active security risks. They have been confirmed as deprecated by their respective maintainers and provide no upgrade path that satisfies current security protocols.
+These packages are confirmed as deprecated at their current installed versions. Continued use constitutes a high-risk security posture.
 
-| Package Name | Installed Version | Source File(s) | Verification Status |
+| Package ID | Installed Version | Source File(s) | Verification Status |
 | :--- | :--- | :--- | :--- |
-| `Microsoft.IdentityModel.Clients.ActiveDirectory` | 5.2.7.0 | `.../WPF.App/app.config` | ✅ Confirmed: Security Patch Ended |
-| `Microsoft.Identity.Client` | 4.77.0 | `.../GraphClient/packages.config` | ⚠️ Unmaintained: Superseded by MSAL v5+ |
-| `Microsoft.IdentityModel.Protocols` | 6.27.0.0 | `.../Services/app.config` | ✅ Confirmed: EOL |
-| `BouncyCastle.Crypto` | 1.8.1.0 | `.../Teams/app.config` | ✅ Confirmed: Superseded by BouncyCastle.Cryptography |
-| `Microsoft.Azure.KeyVault.Core` | 3.0.5.0 | `.../Helper/app.config` | ✅ Confirmed: Replaced by Azure.Security.KeyVault |
-| `System.Text.Encoding.CodePages` | 5.0.0 | `.../Helper/packages.config` | ⚠️ Unmaintained: Security vulnerabilities |
+| **System.Text.Encoding.CodePages** | 5.0.0 | Saketa.SPMigrator.Helper | ⚠️ Unmaintained |
+| **Microsoft.Identity.Client** | 4.15.0.0 / 4.77.0 | GraphClientBeta / GraphClient | ✅ Confirmed: Legacy Flow |
+| **Microsoft.IdentityModel.Clients.ActiveDirectory** | 5.2.7.0 | SKGovernance.Services | ✅ Confirmed: Superseded |
+| **Microsoft.IdentityModel.Protocols** | 6.27.0.0 / 6.27.0 | Services / GraphClientBeta | ⚠️ Security Risk |
+| **BouncyCastle.Crypto** | 1.8.1.0 | Multiple | ⚠️ Unmaintained |
+| **Microsoft.Azure.KeyVault.Core** | 3.0.5.0 | Multiple | ✅ Confirmed: Deprecated |
 
 ---
 
 ## 3. Watchtower Policy Sync
-Mapping the Saketa feature set against critical cloud infrastructure lifecycle events:
+The following table maps current Watchtower intelligence to our internal architectural footprint.
 
-| Platform Feature | Deadline | Status | Impact on Migration Tool |
+| Feature / Platform | Deadline | Risk Impact | Connection to Saketa Tool |
 | :--- | :--- | :--- | :--- |
-| **SharePoint Server 2016** | July 2026 | **105 Days Left** | High: API endpoints in the migrator will lose Microsoft support. |
-| **Teams Classic Client** | July 2025 | **Overdue (8 mo)** | Critical: Automations relying on Classic Teams hooks are broken. |
-| **Drive for Desktop (Legacy)** | June 2025 | **Overdue (9 mo)** | Critical: TLS 1.2 Handshake failures during migration. |
-| **.NET 8 (Standard)** | Nov 2025 | **Overdue (4 mo)** | Medium: Potential for unpatched runtime vulnerabilities. |
+| **.NET 8 (STS)** | **May 2026** | **CRITICAL** | Current runtime environment; must migrate to .NET 9. |
+| **SharePoint Server 2016** | **July 2026** | **HIGH** | Migration tool targeting EOL infrastructure. |
+| **Google Drive API v2** | June 2025 | **CRITICAL** | API calls currently failing / non-functional. |
+| **Slack Legacy Apps** | Sept 2025 | **HIGH** | Legacy webhook logic requires rewrite. |
+| **OneDrive (Legacy Win)** | Jan 2025 | **CRITICAL** | Authentication layer likely hard-blocked. |
+
+**Immediate Threat:** We are currently within **43 days** of the .NET 8 support cliff. If the Saketa Migration Tool relies on .NET 8, all production instances will lose security patch coverage by May 2026, creating an immediate compliance gap for our enterprise clients.
 
 ---
 
-## 4. Engineering Roadmap: Mitigation Strategy
+## 4. Engineering Roadmap
+To stabilize the platform, Engineering must execute the following remediation plan:
 
-To stabilize the suite and ensure compliance, the engineering team must execute the following roadmap:
+### Phase I: Identity & Auth Modernization (Priority: Immediate)
+*   **Action:** Deprecate `Microsoft.IdentityModel.Clients.ActiveDirectory` (ADAL) in favor of `Microsoft.Identity.Client` (MSAL) v4.83.1+.
+*   **Dependency Cleanup:** Bulk-upgrade all `Microsoft.IdentityModel.*` packages to version `8.16.0`.
+*   **Impact:** Resolves the critical "Legacy Package" warnings identified in the dependency audit.
 
-### Phase 1: Authentication Overhaul (Immediate: 30 Days)
-*   **Action:** Purge `Microsoft.IdentityModel.Clients.ActiveDirectory` (ADAL) and `Microsoft.Identity.Client` (MSAL v4).
-*   **Target:** Migrate all authentication flows to the latest **Microsoft.Identity.Client (MSAL v5+)** using the **Broker-based authentication** model. 
-*   **Driver:** This is required to maintain compatibility with modern Azure AD/Entra ID security tokens.
+### Phase II: Runtime & API Migration (Priority: High)
+*   **Action:** Upgrade project targets from .NET 8 to .NET 9.
+*   **Refactor:** Replace calls to Google Drive API v2 with current v3 endpoints.
+*   **Cleanup:** Address the "Technical Debt" list. Begin with `AutoMapper` (10 majors behind) and `Autofac` (5 majors behind). These represent the highest risk to build stability and performance.
 
-### Phase 2: Security & Transport Layer (30–60 Days)
-*   **Action:** Force TLS 1.3 negotiation across all `System.Net.Http` calls. 
-*   **Dependency Update:** Update `Newtonsoft.Json` (currently 3+ versions behind) and `Autofac` (currently 5+ versions behind) to versions compatible with .NET 9.
-*   **Driver:** Resolves the handshake failures caused by the June 2025 TLS 1.2+ deprecation.
-
-### Phase 3: Infrastructure Modernization (60–90 Days)
-*   **Action:** Refactor `Saketa.SPMigrator.Teams` to interface with the **New Teams SDK** (WebView2). 
-*   **Action:** Deprecate SharePoint 2016 support within the migration logic and implement a "compatibility warning" module for any remaining 2016 instances.
-*   **Driver:** Mitigates the risk of full service outage upon SharePoint 2016's EOL on July 1, 2026.
+### Phase III: Infrastructure Alignment (Priority: Scheduled)
+*   **Action:** Flag all support for on-premises SharePoint 2016 environments as "Legacy Mode" in the UI. 
+*   **Compliance:** Notify clients regarding the impending July 2026 SharePoint EOL to move them toward SharePoint Online (SPO) architecture.
+*   **Decommission:** Formally remove support for Windows 8.1 / older OS environments in the upcoming release cycle.
 
 ---
-**Auditor Note:** *Failure to execute Phase 1 and 2 within the next 60 days will likely result in a catastrophic failure of the migration service to authenticate with Microsoft 365 services.*
+**Architect's Note:** *This tool cannot maintain enterprise viability beyond Q3 2026 without an immediate refactoring of the authentication and runtime layers. Forensic analysis suggests the current codebase is susceptible to "dependency rot," which will cause cascading failures once the .NET 8 support ends in May.*

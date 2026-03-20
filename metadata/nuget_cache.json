@@ -1,4 +1,943 @@
 {
+  "Microsoft.Data.Edm|5.8.4": {
+    "name": "Microsoft.Data.Edm",
+    "installed_version": "5.8.4",
+    "latest_version": "5.8.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "SixLabors.Fonts|1.0.0": {
+    "name": "SixLabors.Fonts",
+    "installed_version": "1.0.0",
+    "latest_version": "2.1.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "System.Text.Encoding.CodePages|5.0.0": {
+    "name": "System.Text.Encoding.CodePages",
+    "installed_version": "5.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": true,
+    "alternate_package": "Manual Review Required",
+    "deprecation_reasons": [
+      "UI banner: package deprecated"
+    ],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.2.0": {
+    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
+    "installed_version": "1.15.2.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
+    ]
+  },
+  "Caliburn.Micro.Logging|2.0.3.0": {
+    "name": "Caliburn.Micro.Logging",
+    "installed_version": "2.0.3.0",
+    "latest_version": "2.0.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Abstractions|1.15.2": {
+    "name": "Microsoft.Kiota.Abstractions",
+    "installed_version": "1.15.2",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+    ]
+  },
+  "System.Management.Automation|7.1.3": {
+    "name": "System.Management.Automation",
+    "installed_version": "7.1.3",
+    "latest_version": "7.6.99-rebuild.99",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+    ]
+  },
+  "Microsoft.Data.Services.Client|5.8.4.0": {
+    "name": "Microsoft.Data.Services.Client",
+    "installed_version": "5.8.4.0",
+    "latest_version": "5.8.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "System.Memory.Data|9.0.0.10": {
+    "name": "System.Memory.Data",
+    "installed_version": "9.0.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
+    ]
+  },
+  "Microsoft.Data.OData|5.8.4": {
+    "name": "Microsoft.Data.OData",
+    "installed_version": "5.8.4",
+    "latest_version": "5.8.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "SixLabors.ImageSharp|2.1.4": {
+    "name": "SixLabors.ImageSharp",
+    "installed_version": "2.1.4",
+    "latest_version": "3.1.12",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Form|1.0.1.0": {
+    "name": "Microsoft.Kiota.Serialization.Form",
+    "installed_version": "1.0.1.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "Caliburn.Micro.Logging.NLog|2.0.3.0": {
+    "name": "Caliburn.Micro.Logging.NLog",
+    "installed_version": "2.0.3.0",
+    "latest_version": "2.0.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+    ]
+  },
+  "System.Text.Encodings.Web|9.0.10": {
+    "name": "System.Text.Encodings.Web",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Authentication.Azure|1.0.2": {
+    "name": "Microsoft.Kiota.Authentication.Azure",
+    "installed_version": "1.0.2",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.Memory|4.5.5": {
+    "name": "System.Memory",
+    "installed_version": "4.5.5",
+    "latest_version": "4.6.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "System.Net.Http|4.1.1.3": {
+    "name": "System.Net.Http",
+    "installed_version": "4.1.1.3",
+    "latest_version": "4.3.4",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+    ]
+  },
+  "Microsoft.Extensions.Logging.Abstractions|8.0.0.3": {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "installed_version": "8.0.0.3",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config"
+    ]
+  },
+  "Microsoft.Data.Services.Client|5.8.4": {
+    "name": "Microsoft.Data.Services.Client",
+    "installed_version": "5.8.4",
+    "latest_version": "5.8.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "sqlite-net|1.0.8": {
+    "name": "sqlite-net",
+    "installed_version": "1.0.8",
+    "latest_version": "1.6.292",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Form|1.14.0.0": {
+    "name": "Microsoft.Kiota.Serialization.Form",
+    "installed_version": "1.14.0.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
+  "Caliburn.Micro.Start|3.1.0": {
+    "name": "Caliburn.Micro.Start",
+    "installed_version": "3.1.0",
+    "latest_version": "3.2.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Authentication.Azure|1.15.2": {
+    "name": "Microsoft.Kiota.Authentication.Azure",
+    "installed_version": "1.15.2",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+    ]
+  },
+  "System.Memory.Data|6.0.0": {
+    "name": "System.Memory.Data",
+    "installed_version": "6.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.Extensions.Logging.Abstractions|9.0.0.10": {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "installed_version": "9.0.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
+    ]
+  },
+  "System.Net.Http.Formatting|5.2.7.0": {
+    "name": "System.Net.Http.Formatting",
+    "installed_version": "5.2.7.0",
+    "latest_version": "4.0.20710",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+    ]
+  },
+  "Microsoft.Extensions.Logging.Abstractions|2.1.0": {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "installed_version": "2.1.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "Std.UriTemplate|2.0.1": {
+    "name": "Std.UriTemplate",
+    "installed_version": "2.0.1",
+    "latest_version": "2.0.8",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.Text.Json|9.0.10": {
+    "name": "System.Text.Json",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Json|1.15.0.0": {
+    "name": "Microsoft.Kiota.Serialization.Json",
+    "installed_version": "1.15.0.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "ControlzEx|3.0.2.4": {
+    "name": "ControlzEx",
+    "installed_version": "3.0.2.4",
+    "latest_version": "7.0.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.0": {
+    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
+    "installed_version": "1.15.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.Memory.Data|9.0.10": {
+    "name": "System.Memory.Data",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "Microsoft.Graph.Core|1.20.1.0": {
+    "name": "Microsoft.Graph.Core",
+    "installed_version": "1.20.1.0",
+    "latest_version": "3.2.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+    ]
+  },
+  "System.Net.Http.Primitives|4.2.29.0": {
+    "name": "System.Net.Http.Primitives",
+    "installed_version": "4.2.29.0",
+    "latest_version": "4.2.29.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "Microsoft.Extensions.Logging.Abstractions|9.0.10": {
+    "name": "Microsoft.Extensions.Logging.Abstractions",
+    "installed_version": "9.0.10",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "System.Buffers|4.5.1": {
+    "name": "System.Buffers",
+    "installed_version": "4.5.1",
+    "latest_version": "4.6.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Json|1.15.2.0": {
+    "name": "Microsoft.Kiota.Serialization.Json",
+    "installed_version": "1.15.2.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
+  "System.Text.Json|9.0.9": {
+    "name": "System.Text.Json",
+    "installed_version": "9.0.9",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "DocumentFormat.OpenXml|2.10.1": {
+    "name": "DocumentFormat.OpenXml",
+    "installed_version": "2.10.1",
+    "latest_version": "3.4.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.2": {
+    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
+    "installed_version": "1.15.2",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+    ]
+  },
+  "System.Net.Http|4.3.4": {
+    "name": "System.Net.Http",
+    "installed_version": "4.3.4",
+    "latest_version": "4.3.4",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.Graph.Core|3.0.5.0": {
+    "name": "Microsoft.Graph.Core",
+    "installed_version": "3.0.5.0",
+    "latest_version": "3.2.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "System.Net.Http.WinHttpHandler|7.0.0.0": {
+    "name": "System.Net.Http.WinHttpHandler",
+    "installed_version": "7.0.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+    ]
+  },
+  "Microsoft.Graph|5.68.0": {
+    "name": "Microsoft.Graph",
+    "installed_version": "5.68.0",
+    "latest_version": "5.103.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+    ]
+  },
+  "Caliburn.Micro.Core|3.1.0": {
+    "name": "Caliburn.Micro.Core",
+    "installed_version": "3.1.0",
+    "latest_version": "5.0.258",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
+    ]
+  },
+  "System.Buffers|4.6.1": {
+    "name": "System.Buffers",
+    "installed_version": "4.6.1",
+    "latest_version": "4.6.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "System.Threading.Tasks.Extensions|4.5.4": {
+    "name": "System.Threading.Tasks.Extensions",
+    "installed_version": "4.5.4",
+    "latest_version": "4.6.3",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Text|1.0.1.0": {
+    "name": "Microsoft.Kiota.Serialization.Text",
+    "installed_version": "1.0.1.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "Dropbox.Api|4.9.0": {
+    "name": "Dropbox.Api",
+    "installed_version": "4.9.0",
+    "latest_version": "7.0.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Form|1.0.1": {
+    "name": "Microsoft.Kiota.Serialization.Form",
+    "installed_version": "1.0.1",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.Net.Http.WinHttpHandler|7.0.0": {
+    "name": "System.Net.Http.WinHttpHandler",
+    "installed_version": "7.0.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.Graph.Core|3.2.1.0": {
+    "name": "Microsoft.Graph.Core",
+    "installed_version": "3.2.1.0",
+    "latest_version": "3.2.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
+    ]
+  },
+  "System.Numerics.Vectors|4.1.4.0": {
+    "name": "System.Numerics.Vectors",
+    "installed_version": "4.1.4.0",
+    "latest_version": "4.6.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "Microsoft.Graph.Beta|5.25.0-preview": {
+    "name": "Microsoft.Graph.Beta",
+    "installed_version": "5.25.0-preview",
+    "latest_version": "5.131.0-preview",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
+    ]
+  },
+  "System.ValueTuple|4.5.0": {
+    "name": "System.ValueTuple",
+    "installed_version": "4.5.0",
+    "latest_version": "4.6.2",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
+    ]
+  },
+  "System.ClientModel|1.1.0": {
+    "name": "System.ClientModel",
+    "installed_version": "1.1.0",
+    "latest_version": "1.10.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Text|1.14.0.0": {
+    "name": "Microsoft.Kiota.Serialization.Text",
+    "installed_version": "1.14.0.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
+  "Easy.Logger|2.0.0": {
+    "name": "Easy.Logger",
+    "installed_version": "2.0.0",
+    "latest_version": "4.1.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Form|1.14.0": {
+    "name": "Microsoft.Kiota.Serialization.Form",
+    "installed_version": "1.14.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+    ]
+  },
+  "System.Net.Requests|4.3.0": {
+    "name": "System.Net.Requests",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "Microsoft.Identity.Client|4.15.0.0": {
+    "name": "Microsoft.Identity.Client",
+    "installed_version": "4.15.0.0",
+    "latest_version": "4.83.1",
+    "deprecated": true,
+    "alternate_package": "Manual Review Required",
+    "deprecation_reasons": [
+      "UI banner: package deprecated"
+    ],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
+    ]
+  },
+  "System.Numerics.Vectors|4.1.6.0": {
+    "name": "System.Numerics.Vectors",
+    "installed_version": "4.1.6.0",
+    "latest_version": "4.6.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+    ]
+  },
+  "Microsoft.Graph.Core|3.0.5": {
+    "name": "Microsoft.Graph.Core",
+    "installed_version": "3.0.5",
+    "latest_version": "3.2.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.ClientModel|1.7.0": {
+    "name": "System.ClientModel",
+    "installed_version": "1.7.0",
+    "latest_version": "1.10.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
+  "Tavis.UriTemplates|2.0.0": {
+    "name": "Tavis.UriTemplates",
+    "installed_version": "2.0.0",
+    "latest_version": "2.0.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.SharePoint.Client|14.0.0.0": {
+    "name": "Microsoft.SharePoint.Client",
+    "installed_version": "14.0.0.0",
+    "latest_version": "14.0.4762.1000",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+    ]
+  },
+  "Microsoft.Kiota.Serialization.Json|1.15.0": {
+    "name": "Microsoft.Kiota.Serialization.Json",
+    "installed_version": "1.15.0",
+    "latest_version": "1.22.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "System.Numerics.Vectors|4.5.0": {
+    "name": "System.Numerics.Vectors",
+    "installed_version": "4.5.0",
+    "latest_version": "4.6.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+    ]
+  },
+  "Microsoft.IdentityModel.Abstractions|8.14.0.0": {
+    "name": "Microsoft.IdentityModel.Abstractions",
+    "installed_version": "8.14.0.0",
+    "latest_version": "8.16.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "System.Runtime.CompilerServices.Unsafe|6.0.3.0": {
+    "name": "System.Runtime.CompilerServices.Unsafe",
+    "installed_version": "6.0.3.0",
+    "latest_version": "7.0.0-preview.2.22152.2",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "Autofac|4.6.2": {
+    "name": "Autofac",
+    "installed_version": "4.6.2",
+    "latest_version": "9.1.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+    ]
+  },
   "Microsoft.Graph.Core|3.2.1": {
     "name": "Microsoft.Graph.Core",
     "installed_version": "3.2.1",
@@ -43,22 +982,6 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
     ]
   },
-  "Azure.Core|1.44.1": {
-    "name": "Azure.Core",
-    "installed_version": "1.44.1",
-    "latest_version": "1.51.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
   "ExcelLibrary|1.2011.7.31": {
     "name": "ExcelLibrary",
     "installed_version": "1.2011.7.31",
@@ -89,13 +1012,13 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Clients.ActiveDirectory|5.2.7.0": {
@@ -108,22 +1031,8 @@
       "UI banner: package deprecated"
     ],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
-    ]
-  },
-  "Azure.Data.Tables|12.11.0": {
-    "name": "Azure.Data.Tables",
-    "installed_version": "12.11.0",
-    "latest_version": "12.11.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
     ]
   },
   "System.Text.Encodings.Web|9.0.0.10": {
@@ -147,8 +1056,8 @@
       "UI banner: package deprecated"
     ],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
     ]
   },
   "System.ComponentModel.EventBasedAsync|4.3.0": {
@@ -159,8 +1068,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
     ]
   },
   "ToastNotifications.Messages|2.3.4": {
@@ -182,8 +1091,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
     ]
   },
   "ExtendedNumerics.BigDecimal|2025.1001.2.129": {
@@ -227,19 +1136,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -251,19 +1160,30 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "Microsoft.Identity.Client|4.79.2": {
+    "name": "Microsoft.Identity.Client",
+    "installed_version": "4.79.2",
+    "latest_version": "4.83.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "System.Data.SQLite.Core|1.0.104.0": {
@@ -274,8 +1194,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Xceed.Wpf.Controls|6.0.16356.15490": {
@@ -286,8 +1206,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
     ]
   },
   "Microsoft.SharePoint.Client.Runtime|16.1.0.0": {
@@ -332,8 +1252,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
     ]
   },
@@ -345,20 +1265,32 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "Microsoft.Identity.Client|4.81.0": {
+    "name": "Microsoft.Identity.Client",
+    "installed_version": "4.81.0",
+    "latest_version": "4.83.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
   "System.Text.Json|9.0.0.10": {
@@ -370,18 +1302,6 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
-    ]
-  },
-  "Microsoft.Identity.Client|4.81.0": {
-    "name": "Microsoft.Identity.Client",
-    "installed_version": "4.81.0",
-    "latest_version": "4.83.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
     ]
   },
   "System.Diagnostics.DiagnosticSource|6.0.1": {
@@ -425,8 +1345,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
     ]
   },
   "Microsoft.Kiota.Serialization.Text|1.14.0": {
@@ -440,6 +1360,18 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
     ]
   },
+  "System.Linq.Queryable|4.3.0": {
+    "name": "System.Linq.Queryable",
+    "installed_version": "4.3.0",
+    "latest_version": "4.3.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+    ]
+  },
   "System.Runtime.CompilerServices.Unsafe|6.1.2": {
     "name": "System.Runtime.CompilerServices.Unsafe",
     "installed_version": "6.1.2",
@@ -448,14 +1380,14 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Protocols|6.27.0.0": {
@@ -479,34 +1411,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "Microsoft.IdentityModel.Abstractions|8.14.0": {
-    "name": "Microsoft.IdentityModel.Abstractions",
-    "installed_version": "8.14.0",
-    "latest_version": "8.16.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "System.Diagnostics.DiagnosticSource|6.0.2": {
@@ -517,11 +1434,11 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Zlib.Portable.Signed|1.11.0": {
@@ -532,9 +1449,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Newtonsoft.Json|12.0.0.0": {
@@ -545,15 +1462,15 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -565,15 +1482,15 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Microsoft.NETCore.Platforms|1.1.0": {
@@ -584,8 +1501,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
@@ -597,8 +1514,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
@@ -610,10 +1527,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
     ]
   },
   "System.Threading.Tasks.Extensions|4.2.0.1": {
@@ -624,20 +1541,36 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
+    ]
+  },
+  "Azure.Core|1.44.1": {
+    "name": "Azure.Core",
+    "installed_version": "1.44.1",
+    "latest_version": "1.51.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
   "Microsoft.IdentityModel.JsonWebTokens|8.14.0": {
@@ -648,10 +1581,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "System.Diagnostics.DiagnosticSource|9.0.10": {
@@ -676,6 +1609,17 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
+  "Microsoft.Data.Services.Client|5.8.1.0": {
+    "name": "Microsoft.Data.Services.Client",
+    "installed_version": "5.8.1.0",
+    "latest_version": "5.8.5",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
   "Newtonsoft.Json|13.0.0.0": {
     "name": "Newtonsoft.Json",
     "installed_version": "13.0.0.0",
@@ -684,12 +1628,12 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "Inflector|1.0.0.0": {
@@ -700,11 +1644,11 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config"
     ]
   },
   "Microsoft.PowerShell.5.ReferenceAssemblies|1.1.0": {
@@ -738,10 +1682,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
     ]
   },
   "System.ValueTuple|4.0.3.0": {
@@ -752,15 +1696,30 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+    ]
+  },
+  "AutoMapper|6.0.2": {
+    "name": "AutoMapper",
+    "installed_version": "6.0.2",
+    "latest_version": "16.1.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
   "Microsoft.IdentityModel.JsonWebTokens|8.2.0": {
@@ -772,18 +1731,6 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "Azure.Storage.Blobs|12.25.0": {
-    "name": "Azure.Storage.Blobs",
-    "installed_version": "12.25.0",
-    "latest_version": "12.28.0-beta.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
     ]
   },
   "System.DirectoryServices.AccountManagement|4.7.0": {
@@ -806,11 +1753,11 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "System.Buffers|4.0.3.0": {
@@ -821,9 +1768,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -846,8 +1793,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "System.Security.Claims|4.3.0": {
@@ -858,8 +1805,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
@@ -876,18 +1823,30 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
     ]
   },
-  "Autofac|4.6.2": {
-    "name": "Autofac",
-    "installed_version": "4.6.2",
-    "latest_version": "9.1.0",
+  "System.Xml|4.0.0.0": {
+    "name": "System.Xml",
+    "installed_version": "4.0.0.0",
+    "latest_version": "4.0.0.0",
     "deprecated": false,
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
+  "Azure.Data.Tables|12.11.0": {
+    "name": "Azure.Data.Tables",
+    "installed_version": "12.11.0",
+    "latest_version": "12.11.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Logging|8.14.0": {
@@ -898,22 +1857,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
-    ]
-  },
-  "System.Xml|4.0.0.0": {
-    "name": "System.Xml",
-    "installed_version": "4.0.0.0",
-    "latest_version": "4.0.0.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "System.Dynamic.Runtime|4.3.0": {
@@ -924,8 +1871,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
     ]
   },
   "Azure.Storage.Common|12.24.0.0": {
@@ -937,11 +1884,11 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "System.Buffers|4.0.5.0": {
@@ -952,16 +1899,16 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "log4net|3.2.0": {
@@ -972,12 +1919,12 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
   "Microsoft.SqlServer.SqlManagementObjects|150.18131.0": {
@@ -1010,34 +1957,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
-    ]
-  },
-  "Azure.Storage.Common|12.24.0": {
-    "name": "Azure.Storage.Common",
-    "installed_version": "12.24.0",
-    "latest_version": "12.27.0-beta.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "Microsoft.IdentityModel.Logging|8.2.0": {
-    "name": "Microsoft.IdentityModel.Logging",
-    "installed_version": "8.2.0",
-    "latest_version": "8.16.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
     ]
   },
   "ToastNotifications|2.5.1.0": {
@@ -1049,6 +1972,29 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+    ]
+  },
+  "Azure.Storage.Blobs|12.25.0": {
+    "name": "Azure.Storage.Blobs",
+    "installed_version": "12.25.0",
+    "latest_version": "12.28.0-beta.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
+  "Microsoft.IdentityModel.Logging|8.2.0": {
+    "name": "Microsoft.IdentityModel.Logging",
+    "installed_version": "8.2.0",
+    "latest_version": "8.16.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
     ]
   },
   "System.Formats.Asn1|8.0.1": {
@@ -1072,10 +2018,21 @@
       "UI banner: package deprecated"
     ],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
+    ]
+  },
+  "System.ClientModel|1.7.0.0": {
+    "name": "System.ClientModel",
+    "installed_version": "1.7.0.0",
+    "latest_version": "1.10.0",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
     ]
   },
   "MahApps.Metro|1.6.5": {
@@ -1086,19 +2043,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "System.ClientModel|1.7.0.0": {
-    "name": "System.ClientModel",
-    "installed_version": "1.7.0.0",
-    "latest_version": "1.9.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
     ]
   },
   "Microsoft.Web.WebView2|1.0.1245.22": {
@@ -1110,8 +2056,8 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
     ]
   },
   "System.Security.Cryptography.Algorithms|4.3.1": {
@@ -1122,8 +2068,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
     ]
   },
@@ -1135,22 +2081,23 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
     ]
   },
-  "Azure.Storage.Queues|12.23.0": {
-    "name": "Azure.Storage.Queues",
-    "installed_version": "12.23.0",
-    "latest_version": "12.26.0-beta.1",
+  "Azure.Storage.Common|12.24.0": {
+    "name": "Azure.Storage.Common",
+    "installed_version": "12.24.0",
+    "latest_version": "12.27.0-beta.1",
     "deprecated": false,
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Protocols|6.27.0": {
@@ -1198,12 +2145,12 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "MathNet.Numerics.Signed|4.15.0": {
@@ -1225,8 +2172,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
@@ -1238,10 +2185,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Tokens|8.14.0.0": {
@@ -1252,32 +2199,31 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
-  "Microsoft.Kiota.Serialization.Json|1.15.0": {
-    "name": "Microsoft.Kiota.Serialization.Json",
-    "installed_version": "1.15.0",
-    "latest_version": "1.22.0",
+  "Microsoft.IdentityModel.Protocols|8.2.0": {
+    "name": "Microsoft.IdentityModel.Protocols",
+    "installed_version": "8.2.0",
+    "latest_version": "8.16.0",
     "deprecated": false,
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
     ]
   },
   "Azure.Storage.Files.Shares|12.23.0": {
@@ -1299,9 +2245,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "MathNet.Numerics|4.15.0.0": {
@@ -1312,19 +2258,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1370,10 +2316,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Validators|8.14.0.0": {
@@ -1384,13 +2330,25 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+    ]
+  },
+  "Azure.Storage.Queues|12.23.0": {
+    "name": "Azure.Storage.Queues",
+    "installed_version": "12.23.0",
+    "latest_version": "12.26.0-beta.1",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Protocols.OpenIdConnect|6.27.0": {
@@ -1415,10 +2373,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.Azure.KeyVault.Core|3.0.5.0": {
@@ -1431,21 +2389,21 @@
       "UI banner: package deprecated"
     ],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1457,17 +2415,17 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1490,32 +2448,21 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.Migrator.Shell/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "System.Numerics.Vectors|4.5.0": {
-    "name": "System.Numerics.Vectors",
-    "installed_version": "4.5.0",
-    "latest_version": "4.6.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.Migrator.Shell/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "System.Security.Cryptography.X509Certificates|4.3.0": {
@@ -1537,19 +2484,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1561,11 +2508,11 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Protocols.OpenIdConnect|8.2.0": {
@@ -1587,8 +2534,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.Bcl.AsyncInterfaces|9.0.0.10": {
@@ -1643,8 +2590,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
     ]
   },
@@ -1656,8 +2603,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
     ]
   },
   "Biggy.Data.Json|0.1.0.1": {
@@ -1668,11 +2615,11 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Peformance.Test/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Tokens|8.14.0": {
@@ -1683,10 +2630,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "System.IO.Hashing|8.0.0": {
@@ -1697,9 +2644,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.Bcl.AsyncInterfaces|9.0.0.9": {
@@ -1710,42 +2657,18 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "Microsoft.IdentityModel.Abstractions|8.14.0.0": {
-    "name": "Microsoft.IdentityModel.Abstractions",
-    "installed_version": "8.14.0.0",
-    "latest_version": "8.16.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1757,9 +2680,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
     ]
   },
   "Microsoft-WindowsAPICodePack-Shell|1.1.4": {
@@ -1803,13 +2726,13 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "Biggy.Data.Sqlite|0.1.0.1": {
@@ -1820,8 +2743,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
   "Microsoft.IdentityModel.Tokens|8.2.0": {
@@ -1835,6 +2758,18 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
     ]
   },
+  "System.IO.Packaging|4.7.0": {
+    "name": "System.IO.Packaging",
+    "installed_version": "4.7.0",
+    "latest_version": "11.0.0-preview.2.26159.112",
+    "deprecated": false,
+    "alternate_package": null,
+    "deprecation_reasons": [],
+    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+    ]
+  },
   "Microsoft.Data.Edm|5.8.4.0": {
     "name": "Microsoft.Data.Edm",
     "installed_version": "5.8.4.0",
@@ -1843,19 +2778,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -1867,12 +2802,12 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "Microsoft.Bcl.AsyncInterfaces|9.0.10": {
@@ -1972,11 +2907,11 @@
     "deprecation_reasons": [],
     "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
     ]
   },
   "Microsoft.Bcl.AsyncInterfaces|9.0.9": {
@@ -1987,13 +2922,13 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Portable.BouncyCastle|1.8.6": {
@@ -2015,9 +2950,9 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
   "Microsoft.Kiota.Authentication.Azure|1.15.2.0": {
@@ -2028,10 +2963,10 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config"
     ]
   },
   "Caliburn.Micro|3.1.0": {
@@ -2042,8 +2977,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
     ]
   },
   "Microsoft.IO.RecyclableMemoryStream|2.3.2": {
@@ -2065,13 +3000,13 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Microsoft.Data.OData|5.8.4.0": {
@@ -2082,16 +3017,16 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -2103,43 +3038,19 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "System.Runtime.CompilerServices.Unsafe|6.0.3.0": {
-    "name": "System.Runtime.CompilerServices.Unsafe",
-    "installed_version": "6.0.3.0",
-    "latest_version": "7.0.0-preview.2.22152.2",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   },
@@ -2151,11 +3062,11 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "SharpZipLib|1.3.3": {
@@ -2177,8 +3088,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
@@ -2190,20 +3101,8 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
-    ]
-  },
-  "Caliburn.Micro.Core|3.1.0": {
-    "name": "Caliburn.Micro.Core",
-    "installed_version": "3.1.0",
-    "latest_version": "5.0.258",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
     ]
   },
   "Microsoft.Kiota.Abstractions|1.15.0": {
@@ -2218,301 +3117,6 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
     ]
   },
-  "System.Linq.Queryable|4.3.0": {
-    "name": "System.Linq.Queryable",
-    "installed_version": "4.3.0",
-    "latest_version": "4.3.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Data.Services.Client|5.8.1.0": {
-    "name": "Microsoft.Data.Services.Client",
-    "installed_version": "5.8.1.0",
-    "latest_version": "5.8.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
-    ]
-  },
-  "System.Memory.Data|6.0.0.0": {
-    "name": "System.Memory.Data",
-    "installed_version": "6.0.0.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "Microsoft.Data.Edm|5.8.4": {
-    "name": "Microsoft.Data.Edm",
-    "installed_version": "5.8.4",
-    "latest_version": "5.8.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "SixLabors.Fonts|1.0.0": {
-    "name": "SixLabors.Fonts",
-    "installed_version": "1.0.0",
-    "latest_version": "2.1.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
-    ]
-  },
-  "System.Text.Encoding.CodePages|5.0.0": {
-    "name": "System.Text.Encoding.CodePages",
-    "installed_version": "5.0.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": true,
-    "alternate_package": "Manual Review Required",
-    "deprecation_reasons": [
-      "UI banner: package deprecated"
-    ],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.2.0": {
-    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
-    "installed_version": "1.15.2.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
-    ]
-  },
-  "Caliburn.Micro.Logging|2.0.3.0": {
-    "name": "Caliburn.Micro.Logging",
-    "installed_version": "2.0.3.0",
-    "latest_version": "2.0.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Abstractions|1.15.2": {
-    "name": "Microsoft.Kiota.Abstractions",
-    "installed_version": "1.15.2",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "System.Management.Automation|7.1.3": {
-    "name": "System.Management.Automation",
-    "installed_version": "7.1.3",
-    "latest_version": "7.6.99-rebuild.99",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
-    ]
-  },
-  "Microsoft.Data.Services.Client|5.8.4.0": {
-    "name": "Microsoft.Data.Services.Client",
-    "installed_version": "5.8.4.0",
-    "latest_version": "5.8.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2013SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SP2010SKClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "System.Memory.Data|9.0.0.10": {
-    "name": "System.Memory.Data",
-    "installed_version": "9.0.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
-    ]
-  },
-  "Microsoft.Data.OData|5.8.4": {
-    "name": "Microsoft.Data.OData",
-    "installed_version": "5.8.4",
-    "latest_version": "5.8.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "SixLabors.ImageSharp|2.1.4": {
-    "name": "SixLabors.ImageSharp",
-    "installed_version": "2.1.4",
-    "latest_version": "3.1.12",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
-    ]
-  },
-  "System.Text.Encodings.Web|9.0.10": {
-    "name": "System.Text.Encodings.Web",
-    "installed_version": "9.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Form|1.0.1.0": {
-    "name": "Microsoft.Kiota.Serialization.Form",
-    "installed_version": "1.0.1.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
-    ]
-  },
-  "Caliburn.Micro.Logging.NLog|2.0.3.0": {
-    "name": "Caliburn.Micro.Logging.NLog",
-    "installed_version": "2.0.3.0",
-    "latest_version": "2.0.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Authentication.Azure|1.0.2": {
-    "name": "Microsoft.Kiota.Authentication.Azure",
-    "installed_version": "1.0.2",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.Memory|4.5.5": {
-    "name": "System.Memory",
-    "installed_version": "4.5.5",
-    "latest_version": "4.6.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "System.Net.Http|4.1.1.3": {
-    "name": "System.Net.Http",
-    "installed_version": "4.1.1.3",
-    "latest_version": "4.3.4",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
-    ]
-  },
-  "Microsoft.Data.Services.Client|5.8.4": {
-    "name": "Microsoft.Data.Services.Client",
-    "installed_version": "5.8.4",
-    "latest_version": "5.8.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "sqlite-net|1.0.8": {
-    "name": "sqlite-net",
-    "installed_version": "1.0.8",
-    "latest_version": "1.6.292",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/SKModels/packages.config"
-    ]
-  },
-  "Microsoft.Extensions.Logging.Abstractions|8.0.0.3": {
-    "name": "Microsoft.Extensions.Logging.Abstractions",
-    "installed_version": "8.0.0.3",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config"
-    ]
-  },
   "System.Text.Encodings.Web|9.0.9": {
     "name": "System.Text.Encodings.Web",
     "installed_version": "9.0.9",
@@ -2521,604 +3125,13 @@
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Form|1.14.0.0": {
-    "name": "Microsoft.Kiota.Serialization.Form",
-    "installed_version": "1.14.0.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
-    ]
-  },
-  "Caliburn.Micro.Start|3.1.0": {
-    "name": "Caliburn.Micro.Start",
-    "installed_version": "3.1.0",
-    "latest_version": "3.2.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Authentication.Azure|1.15.2": {
-    "name": "Microsoft.Kiota.Authentication.Azure",
-    "installed_version": "1.15.2",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "System.Memory.Data|6.0.0": {
-    "name": "System.Memory.Data",
-    "installed_version": "6.0.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Microsoft.Extensions.Logging.Abstractions|9.0.0.10": {
-    "name": "Microsoft.Extensions.Logging.Abstractions",
-    "installed_version": "9.0.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config"
-    ]
-  },
-  "System.Net.Http.Formatting|5.2.7.0": {
-    "name": "System.Net.Http.Formatting",
-    "installed_version": "5.2.7.0",
-    "latest_version": "4.0.20710",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config"
-    ]
-  },
-  "Microsoft.Extensions.Logging.Abstractions|2.1.0": {
-    "name": "Microsoft.Extensions.Logging.Abstractions",
-    "installed_version": "2.1.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config",
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Std.UriTemplate|2.0.1": {
-    "name": "Std.UriTemplate",
-    "installed_version": "2.0.1",
-    "latest_version": "2.0.8",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.Text.Json|9.0.10": {
-    "name": "System.Text.Json",
-    "installed_version": "9.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Json|1.15.0.0": {
-    "name": "Microsoft.Kiota.Serialization.Json",
-    "installed_version": "1.15.0.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
-    ]
-  },
-  "ControlzEx|3.0.2.4": {
-    "name": "ControlzEx",
-    "installed_version": "3.0.2.4",
-    "latest_version": "7.0.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.0": {
-    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
-    "installed_version": "1.15.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.Memory.Data|9.0.10": {
-    "name": "System.Memory.Data",
-    "installed_version": "9.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "Microsoft.Graph.Core|1.20.1.0": {
-    "name": "Microsoft.Graph.Core",
-    "installed_version": "1.20.1.0",
-    "latest_version": "3.2.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
-    ]
-  },
-  "System.Net.Http.Primitives|4.2.29.0": {
-    "name": "System.Net.Http.Primitives",
-    "installed_version": "4.2.29.0",
-    "latest_version": "4.2.29.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
-    ]
-  },
-  "Microsoft.Extensions.Logging.Abstractions|9.0.10": {
-    "name": "Microsoft.Extensions.Logging.Abstractions",
-    "installed_version": "9.0.10",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "System.Buffers|4.5.1": {
-    "name": "System.Buffers",
-    "installed_version": "4.5.1",
-    "latest_version": "4.6.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
-    ]
-  },
-  "System.Text.Json|9.0.9": {
-    "name": "System.Text.Json",
-    "installed_version": "9.0.9",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Json|1.15.2.0": {
-    "name": "Microsoft.Kiota.Serialization.Json",
-    "installed_version": "1.15.2.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
-    ]
-  },
-  "DocumentFormat.OpenXml|2.10.1": {
-    "name": "DocumentFormat.OpenXml",
-    "installed_version": "2.10.1",
-    "latest_version": "3.4.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Http.HttpClientLibrary|1.15.2": {
-    "name": "Microsoft.Kiota.Http.HttpClientLibrary",
-    "installed_version": "1.15.2",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "System.Net.Http|4.3.4": {
-    "name": "System.Net.Http",
-    "installed_version": "4.3.4",
-    "latest_version": "4.3.4",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config"
-    ]
-  },
-  "Microsoft.Graph.Core|3.0.5.0": {
-    "name": "Microsoft.Graph.Core",
-    "installed_version": "3.0.5.0",
-    "latest_version": "3.2.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
-    ]
-  },
-  "System.Net.Http.WinHttpHandler|7.0.0.0": {
-    "name": "System.Net.Http.WinHttpHandler",
-    "installed_version": "7.0.0.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
-    ]
-  },
-  "Microsoft.Graph|5.68.0": {
-    "name": "Microsoft.Graph",
-    "installed_version": "5.68.0",
-    "latest_version": "5.103.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "System.Buffers|4.6.1": {
-    "name": "System.Buffers",
-    "installed_version": "4.6.1",
-    "latest_version": "4.6.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Text|1.0.1.0": {
-    "name": "Microsoft.Kiota.Serialization.Text",
-    "installed_version": "1.0.1.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config"
-    ]
-  },
-  "AutoMapper|6.0.2": {
-    "name": "AutoMapper",
-    "installed_version": "6.0.2",
-    "latest_version": "16.1.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Dropbox.Api|4.9.0": {
-    "name": "Dropbox.Api",
-    "installed_version": "4.9.0",
-    "latest_version": "7.0.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Form|1.0.1": {
-    "name": "Microsoft.Kiota.Serialization.Form",
-    "installed_version": "1.0.1",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.Net.Http.WinHttpHandler|7.0.0": {
-    "name": "System.Net.Http.WinHttpHandler",
-    "installed_version": "7.0.0",
-    "latest_version": "11.0.0-preview.2.26159.112",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Microsoft.Graph.Core|3.2.1.0": {
-    "name": "Microsoft.Graph.Core",
-    "installed_version": "3.2.1.0",
-    "latest_version": "3.2.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config"
-    ]
-  },
-  "System.Numerics.Vectors|4.1.4.0": {
-    "name": "System.Numerics.Vectors",
-    "installed_version": "4.1.4.0",
-    "latest_version": "4.6.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
-    ]
-  },
-  "Microsoft.Graph.Beta|5.25.0-preview": {
-    "name": "Microsoft.Graph.Beta",
-    "installed_version": "5.25.0-preview",
-    "latest_version": "5.131.0-preview",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config"
-    ]
-  },
-  "System.ClientModel|1.1.0": {
-    "name": "System.ClientModel",
-    "installed_version": "1.1.0",
-    "latest_version": "1.9.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.ValueTuple|4.5.0": {
-    "name": "System.ValueTuple",
-    "installed_version": "4.5.0",
-    "latest_version": "4.6.2",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Text|1.14.0.0": {
-    "name": "Microsoft.Kiota.Serialization.Text",
-    "installed_version": "1.14.0.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
-    ]
-  },
-  "Easy.Logger|2.0.0": {
-    "name": "Easy.Logger",
-    "installed_version": "2.0.0",
-    "latest_version": "4.1.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Microsoft.Kiota.Serialization.Form|1.14.0": {
-    "name": "Microsoft.Kiota.Serialization.Form",
-    "installed_version": "1.14.0",
-    "latest_version": "1.22.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
-    ]
-  },
-  "System.Net.Requests|4.3.0": {
-    "name": "System.Net.Requests",
-    "installed_version": "4.3.0",
-    "latest_version": "4.3.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.Identity.Client|4.15.0.0": {
-    "name": "Microsoft.Identity.Client",
-    "installed_version": "4.15.0.0",
-    "latest_version": "4.83.1",
-    "deprecated": true,
-    "alternate_package": "Manual Review Required",
-    "deprecation_reasons": [
-      "UI banner: package deprecated"
-    ],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config"
-    ]
-  },
-  "System.Numerics.Vectors|4.1.6.0": {
-    "name": "System.Numerics.Vectors",
-    "installed_version": "4.1.6.0",
-    "latest_version": "4.6.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config"
-    ]
-  },
-  "Microsoft.Graph.Core|3.0.5": {
-    "name": "Microsoft.Graph.Core",
-    "installed_version": "3.0.5",
-    "latest_version": "3.2.5",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "System.ClientModel|1.7.0": {
-    "name": "System.ClientModel",
-    "installed_version": "1.7.0",
-    "latest_version": "1.9.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config"
-    ]
-  },
-  "Tavis.UriTemplates|2.0.0": {
-    "name": "Tavis.UriTemplates",
-    "installed_version": "2.0.0",
-    "latest_version": "2.0.0",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
-    ]
-  },
-  "Microsoft.SharePoint.Client|14.0.0.0": {
-    "name": "Microsoft.SharePoint.Client",
-    "installed_version": "14.0.0.0",
-    "latest_version": "14.0.4762.1000",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
   "Enums.NET|4.0.1": {
@@ -3132,55 +3145,42 @@
       "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config"
     ]
   },
-  "Microsoft.Identity.Client|4.79.2": {
-    "name": "Microsoft.Identity.Client",
-    "installed_version": "4.79.2",
-    "latest_version": "4.83.1",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config"
-    ]
-  },
-  "Microsoft.IdentityModel.Protocols|8.2.0": {
-    "name": "Microsoft.IdentityModel.Protocols",
-    "installed_version": "8.2.0",
+  "Microsoft.IdentityModel.Abstractions|8.14.0": {
+    "name": "Microsoft.IdentityModel.Abstractions",
+    "installed_version": "8.14.0",
     "latest_version": "8.16.0",
     "deprecated": false,
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/packages.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config"
     ]
   },
-  "System.IO.Packaging|4.7.0": {
-    "name": "System.IO.Packaging",
-    "installed_version": "4.7.0",
+  "System.Memory.Data|6.0.0.0": {
+    "name": "System.Memory.Data",
+    "installed_version": "6.0.0.0",
     "latest_version": "11.0.0-preview.2.26159.112",
     "deprecated": false,
     "alternate_package": null,
     "deprecation_reasons": [],
     "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/packages.config"
-    ]
-  },
-  "System.Threading.Tasks.Extensions|4.5.4": {
-    "name": "System.Threading.Tasks.Extensions",
-    "installed_version": "4.5.4",
-    "latest_version": "4.6.3",
-    "deprecated": false,
-    "alternate_package": null,
-    "deprecation_reasons": [],
-    "sources": [
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Turbo/packages.config",
-      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.Host/packages.config"
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SharePoint.Client/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Automation/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.WPF.App/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SKGovernance.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClientBeta/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.GraphClient/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Services/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Slack/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Alfresco/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Teams/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.SoapManager/app.config",
+      "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Helper/app.config"
     ]
   }
 }

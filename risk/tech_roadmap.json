@@ -1,39 +1,60 @@
 {
   "threats": [
     {
-      "platform": ".NET",
-      "feature_or_api": ".NET 8 (Standard Term Support)",
+      "platform": "Microsoft",
+      "feature_or_api": "Partner Center app+user APIs (MFA Enforcement)",
+      "deadline": "2026-04",
+      "impact_summary": "All app+user API calls made without multifactor authentication (MFA) will be blocked, resulting in a 401 response code and 900421 error.",
+      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
+    },
+    {
+      "platform": "Microsoft",
+      "feature_or_api": "Reconciliation files ReferenceId attribute",
+      "deadline": "2026-04",
+      "impact_summary": "Attribute format changes to structured JSON. Partners parsing ReferenceId as a string must update logic to handle the new JSON structure.",
+      "source_url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-march"
+    },
+    {
+      "platform": "Microsoft",
+      "feature_or_api": ".NET 9",
       "deadline": "2026-05",
-      "impact_summary": "End of support for .NET 8. Applications must migrate to .NET 9 or later to continue receiving security patches.",
-      "source_url": "https://dotnet.microsoft.com/en-us/platform/support/policy"
+      "impact_summary": "End of servicing for .NET 9. No new security or non-security updates will be provided after this date.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
-      "platform": "SharePoint",
-      "feature_or_api": "SharePoint Server 2016",
-      "deadline": "2026-07",
-      "impact_summary": "Extended support ends for SharePoint Server 2016. On-premises environments will no longer receive security updates.",
-      "source_url": "https://learn.microsoft.com/en-us/lifecycle/products/sharepoint-server-2016"
+      "platform": "Microsoft",
+      "feature_or_api": "Azure API for FHIR (Gen 1)",
+      "deadline": "2026-09",
+      "impact_summary": "Full product retirement. Service will no longer be supported, requiring migration to newer offerings.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
-      "platform": "Google Drive",
-      "feature_or_api": "Drive API v2",
-      "deadline": "2025-06",
-      "impact_summary": "Google is sunsetting Drive API v2. Applications still calling v2 endpoints will experience breaking failures.",
-      "source_url": "https://developers.google.com/drive/api/guides/ref-v2-deprecations"
+      "platform": "Microsoft",
+      "feature_or_api": "Office 2021 Suite (Access, Excel, Outlook, Word, etc.)",
+      "deadline": "2026-10",
+      "impact_summary": "Full product retirement. No further security or non-security updates will be provided.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
-      "platform": "Slack",
-      "feature_or_api": "Legacy Workspace Apps",
-      "deadline": "2025-09",
-      "impact_summary": "Legacy Slack app configurations will be disabled in favor of granular permissions and Socket Mode.",
-      "source_url": "https://api.slack.com/changelog/2024-09-deprecating-legacy-workspace-apps"
+      "platform": "Microsoft",
+      "feature_or_api": ".NET 8 (LTS)",
+      "deadline": "2026-11",
+      "impact_summary": "End of servicing for .NET 8 Long Term Support version.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     },
     {
-      "platform": "OneDrive",
-      "feature_or_api": "OneDrive Sync App for Windows 7/8/8.1",
-      "deadline": "2025-01",
-      "impact_summary": "OneDrive sync client support for older Windows versions is fully discontinued, leading to authentication errors.",
-      "source_url": "https://support.microsoft.com/en-us/office/onedrive-system-requirements-cc0cb2b8-f446-445d-9b53-467439567990"
+      "platform": "Microsoft",
+      "feature_or_api": "Azure Functions 1.0",
+      "deadline": "2026-09",
+      "impact_summary": "Official deprecation and end of support for the 1.x version of Azure Functions.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
+    },
+    {
+      "platform": "Microsoft",
+      "feature_or_api": "Azure Application Gateway v1",
+      "deadline": "2026-04",
+      "impact_summary": "Full retirement of v1 SKU. Requires migration to v2 to avoid service disruption.",
+      "source_url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026"
     }
   ]
 }

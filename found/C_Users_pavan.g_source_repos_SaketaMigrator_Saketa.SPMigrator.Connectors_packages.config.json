@@ -1,9 +1,0 @@
-{
-  "source_file": "C:/Users/pavan.g/source/repos/SaketaMigrator/Saketa.SPMigrator.Connectors/packages.config",
-  "dependencies": [
-    {
-      "name": "MediaTypeMap",
-      "version": "2.1.0.0"
-    }
-  ]
-}
